@@ -207,7 +207,8 @@ class VeterinaryClinicAPITester:
         if self.failed_tests:
             print(f"\n❌ Failed Tests:")
             for test in self.failed_tests:
-                print(f"   - {test['test']}: {test.get('error', f\"Status {test.get('actual', 'unknown')} != {test.get('expected', 'unknown')}\")}")
+                error_msg = test.get('error', f"Status {test.get('actual', 'unknown')} != {test.get('expected', 'unknown')}")
+                print(f"   - {test['test']}: {error_msg}")
 
         return self.tests_passed == self.tests_run
 
