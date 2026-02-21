@@ -1,0 +1,154 @@
+{
+  "project_name": "Renee Pet Clinic",
+  "design_philosophy": {
+    "theme": "light",
+    "tone": "Trustworthy, Professional, Compassionate, Clean",
+    "core_concept": "Medical Excellence meets Pet-Friendly Warmth",
+    "visual_style": "Modern Medical with Organic Softness"
+  },
+  "typography": {
+    "font_family_heading": "Poppins, sans-serif",
+    "font_family_body": "Inter, sans-serif",
+    "scaling": {
+      "h1": "text-4xl md:text-6xl font-bold tracking-tight leading-tight",
+      "h2": "text-3xl md:text-5xl font-semibold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-medium",
+      "body": "text-base md:text-lg leading-relaxed text-gray-600",
+      "caption": "text-sm font-medium tracking-wide uppercase text-blue-600"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap');"
+    ]
+  },
+  "colors": {
+    "primary": {
+      "DEFAULT": "#1E5BBF",
+      "foreground": "#FFFFFF",
+      "hover": "#164A99",
+      "active": "#103570"
+    },
+    "secondary": {
+      "DEFAULT": "#EAF2FF",
+      "foreground": "#1E5BBF"
+    },
+    "accent": {
+      "DEFAULT": "#4F86F7",
+      "foreground": "#FFFFFF"
+    },
+    "background": {
+      "DEFAULT": "#FFFFFF",
+      "alt": "#F8FAFC"
+    },
+    "text": {
+      "primary": "#1A1A1A",
+      "secondary": "#64748B",
+      "muted": "#94A3B8"
+    },
+    "status": {
+      "success": "#10B981",
+      "error": "#EF4444",
+      "warning": "#F59E0B"
+    }
+  },
+  "layout": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_spacing": "py-20 md:py-32",
+    "grid_gap": "gap-8",
+    "radius": {
+      "default": "rounded-2xl",
+      "button": "rounded-full",
+      "card": "rounded-2xl"
+    }
+  },
+  "components": {
+    "button": {
+      "primary": "bg-[#1E5BBF] text-white hover:bg-[#164A99] shadow-[0_4px_14px_0_rgba(30,91,191,0.39)] transition-all hover:scale-105 active:scale-95 font-medium px-8 py-3 rounded-full",
+      "secondary": "bg-[#EAF2FF] text-[#1E5BBF] hover:bg-[#dbeafe] transition-all font-medium px-8 py-3 rounded-full",
+      "outline": "border-2 border-[#1E5BBF] text-[#1E5BBF] hover:bg-[#1E5BBF] hover:text-white transition-all font-medium px-8 py-3 rounded-full"
+    },
+    "card": {
+      "base": "bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden",
+      "service": "group p-8 hover:-translate-y-1 relative"
+    },
+    "input": {
+      "base": "flex h-12 w-full rounded-xl border border-gray-200 bg-white px-4 py-2 text-sm ring-offset-white file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-gray-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1E5BBF] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "soft": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "glow": "shadow-[0_0_20px_rgba(30,91,191,0.15)]"
+    },
+    "gradients": {
+      "hero_overlay": "bg-gradient-to-r from-white via-white/80 to-transparent",
+      "blue_soft": "bg-gradient-to-br from-[#EAF2FF] to-white"
+    },
+    "decorations": {
+      "blob": "absolute blur-3xl opacity-30 animate-pulse-slow"
+    }
+  },
+  "image_urls": {
+    "hero": "https://images.pexels.com/photos/8736417/pexels-photo-8736417.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "about_us": "https://images.pexels.com/photos/6235124/pexels-photo-6235124.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "services": {
+      "dental": "https://images.pexels.com/photos/6235113/pexels-photo-6235113.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "surgery": "https://images.pexels.com/photos/7407060/pexels-photo-7407060.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "wellness": "https://images.pexels.com/photos/6235648/pexels-photo-6235648.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "grooming": "https://images.pexels.com/photos/19145895/pexels-photo-19145895.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "cat_care": "https://images.pexels.com/photos/28644631/pexels-photo-28644631.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    "placeholders": {
+      "map": "https://maps.google.com/maps?q=veterinary+clinic&t=&z=13&ie=UTF8&iwloc=&output=embed"
+    }
+  },
+  "motion": {
+    "fade_up": {
+      "initial": { "opacity": 0, "y": 20 },
+      "whileInView": { "opacity": 1, "y": 0 },
+      "viewport": { "once": true },
+      "transition": { "duration": 0.5, "ease": "easeOut" }
+    },
+    "stagger_children": {
+      "hidden": { "opacity": 0 },
+      "show": {
+        "opacity": 1,
+        "transition": {
+          "staggerChildren": 0.1
+        }
+      }
+    }
+  },
+  "instructions_to_main_agent": [
+    "Install 'lucide-react' for all icons.",
+    "Install 'framer-motion' for scroll animations.",
+    "Use 'react-hook-form' and 'zod' for the appointment form validation.",
+    "Use 'tailwind-merge' and 'clsx' for conditional class merging.",
+    "Ensure the Navbar is sticky and has a backdrop-blur effect on scroll.",
+    "The Hero section must have a high-quality image on the right and text on the left (desktop), stacked on mobile.",
+    "Services section should use a grid of 4 columns on large screens, 2 on medium, 1 on small.",
+    "The Appointment form should be clean, centered, and distinct from the footer.",
+    "Footer must contain social icons, links, and clinic contact info.",
+    "Use the provided colors strictly. Do not introduce new primary colors.",
+    "Test all interactive elements with data-testid attributes."
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+      "You tend to converge toward generic, 'on distribution' outputs. In frontend design, this creates what users call the 'AI slop' aesthetic. Avoid this: make creative, distinctive frontends that surprise and delight.",
+      "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+      "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+      "Create depth through layered design elements with z-index hierarchy",
+      "Use glass-morphism effects with backdrop filters (12-24px blur)",
+      "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+      "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+      "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+      "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚 etc for icons.",
+      "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+      "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+      "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+      "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+      "Prioritize using pre-existing components from src/components/ui when applicable",
+      "Create new components that match the style and conventions of existing components when needed",
+      "Components MUST use named exports (export const ComponentName = ...)",
+      "Pages MUST use default exports (export default function PageName() {...})",
+      "Use sonner for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
