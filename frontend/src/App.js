@@ -614,6 +614,7 @@ const AppointmentSection = () => {
                 <Popover>
                   <PopoverTrigger asChild>
                     <Button
+                      type="button"
                       variant="outline"
                       className="w-full form-input justify-start text-left font-normal"
                       data-testid="select-date"
@@ -627,12 +628,16 @@ const AppointmentSection = () => {
                       mode="single"
                       selected={date}
                       onSelect={(selectedDate) => {
-                        setDate(selectedDate);
                         if (selectedDate) {
-                          setValue("preferred_date", format(selectedDate, "yyyy-MM-dd"));
+                          setDate(selectedDate);
+                          setValue("preferred_date", format(selectedDate, "yyyy-MM-dd"), { shouldValidate: true });
                         }
                       }}
-                      disabled={(d) => d < new Date()}
+                      disabled={(d) => {
+                        const today = new Date();
+                        today.setHours(0, 0, 0, 0);
+                        return d < today;
+                      }}
                       initialFocus
                     />
                   </PopoverContent>
