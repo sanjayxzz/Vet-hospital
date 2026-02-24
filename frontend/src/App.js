@@ -298,9 +298,12 @@ const HeroSection = () => {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center pt-20 paw-pattern"
+      className="relative min-h-screen flex items-center pt-20 paw-pattern overflow-hidden"
       data-testid="hero-section"
     >
+      {/* Decorative paw prints */}
+      <HeroPawDecorations />
+      
       {/* Decorative blobs */}
       <div className="absolute top-40 left-10 w-72 h-72 bg-[#4F86F7] rounded-full blur-[120px] opacity-20 animate-pulse-soft" />
       <div className="absolute bottom-20 right-10 w-96 h-96 bg-[#1E5BBF] rounded-full blur-[150px] opacity-15 animate-pulse-soft" />
