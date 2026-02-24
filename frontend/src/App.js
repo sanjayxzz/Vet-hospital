@@ -70,17 +70,17 @@ const PawPrint = ({ className = "", style = {} }) => (
 const HeroPawDecorations = () => {
   const pawPrints = [
     // Right side diagonal trail (going down-right)
-    { top: '8%', right: '8%', size: 'paw-md', rotation: 25, opacity: 0.06, delay: 0 },
-    { top: '18%', right: '5%', size: 'paw-sm', rotation: 30, opacity: 0.05, delay: 0.5 },
-    { top: '28%', right: '12%', size: 'paw-lg', rotation: 20, opacity: 0.07, delay: 1 },
-    { top: '42%', right: '6%', size: 'paw-md', rotation: 35, opacity: 0.05, delay: 1.5 },
-    { top: '55%', right: '15%', size: 'paw-sm', rotation: 15, opacity: 0.06, delay: 2 },
+    { top: '8%', right: '8%', size: 'paw-md', rotation: 25, opacity: 0.09, delay: 0 },
+    { top: '18%', right: '5%', size: 'paw-sm', rotation: 30, opacity: 0.07, delay: 0.5 },
+    { top: '28%', right: '12%', size: 'paw-lg', rotation: 20, opacity: 0.10, delay: 1 },
+    { top: '42%', right: '6%', size: 'paw-md', rotation: 35, opacity: 0.08, delay: 1.5 },
+    { top: '55%', right: '15%', size: 'paw-sm', rotation: 15, opacity: 0.09, delay: 2 },
     // Left side scattered
-    { top: '65%', left: '3%', size: 'paw-sm', rotation: -20, opacity: 0.04, delay: 2.5 },
-    { top: '78%', left: '8%', size: 'paw-md', rotation: -15, opacity: 0.05, delay: 3 },
+    { top: '65%', left: '3%', size: 'paw-sm', rotation: -20, opacity: 0.06, delay: 2.5 },
+    { top: '78%', left: '8%', size: 'paw-md', rotation: -15, opacity: 0.08, delay: 3 },
     // Bottom area
-    { bottom: '12%', right: '25%', size: 'paw-sm', rotation: 40, opacity: 0.04, delay: 3.5 },
-    { bottom: '5%', right: '35%', size: 'paw-md', rotation: 25, opacity: 0.05, delay: 4 },
+    { bottom: '12%', right: '25%', size: 'paw-sm', rotation: 40, opacity: 0.07, delay: 3.5 },
+    { bottom: '5%', right: '35%', size: 'paw-md', rotation: 25, opacity: 0.08, delay: 4 },
   ];
 
   return (
