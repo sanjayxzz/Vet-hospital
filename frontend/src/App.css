@@ -203,3 +203,48 @@
 .paw-pattern {
     background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 35c-2.5 0-4.5 2-4.5 4.5s2 4.5 4.5 4.5 4.5-2 4.5-4.5-2-4.5-4.5-4.5zm-8-10c-2 0-3.5 1.5-3.5 3.5s1.5 3.5 3.5 3.5 3.5-1.5 3.5-3.5-1.5-3.5-3.5-3.5zm16 0c-2 0-3.5 1.5-3.5 3.5s1.5 3.5 3.5 3.5 3.5-1.5 3.5-3.5-1.5-3.5-3.5-3.5zm-8-8c-2 0-3.5 1.5-3.5 3.5s1.5 3.5 3.5 3.5 3.5-1.5 3.5-3.5-1.5-3.5-3.5-3.5z' fill='%231E5BBF' fill-opacity='0.03'/%3E%3C/svg%3E");
 }
+
+/* Decorative Paw Print Styles */
+.paw-decoration {
+    position: absolute;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.paw-print {
+    position: absolute;
+    opacity: 0.08;
+    pointer-events: none;
+}
+
+.paw-print svg {
+    fill: #4F86F7;
+}
+
+.paw-print.primary svg {
+    fill: #1E5BBF;
+}
+
+/* Paw print sizes */
+.paw-sm { width: 24px; height: 24px; }
+.paw-md { width: 36px; height: 36px; }
+.paw-lg { width: 48px; height: 48px; }
+
+/* Subtle floating animation */
+@keyframes paw-float {
+    0%, 100% { transform: translateY(0) rotate(var(--paw-rotation, 0deg)); }
+    50% { transform: translateY(-6px) rotate(var(--paw-rotation, 0deg)); }
+}
+
+.paw-animate {
+    animation: paw-float 8s ease-in-out infinite;
+}
+
+/* Footer paw decorations - lighter for dark background */
+.footer-paw-decoration .paw-print {
+    opacity: 0.12;
+}
+
+.footer-paw-decoration .paw-print svg {
+    fill: #ffffff;
+}
