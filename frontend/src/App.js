@@ -419,8 +419,8 @@ const AboutSection = () => {
           >
             <div className="rounded-3xl overflow-hidden shadow-xl">
               <img
-                src="https://images.pexels.com/photos/6235124/pexels-photo-6235124.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-                alt="Veterinary team"
+                src="https://customer-assets.emergentagent.com/job_paw-care-premium/artifacts/hp2igy0n_2020-05-02.webp"
+                alt="Renee Vet Hospital veterinary team caring for pets"
                 className="w-full h-[450px] object-cover"
                 data-testid="about-image"
               />
