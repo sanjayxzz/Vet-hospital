@@ -98,11 +98,11 @@ const features = [
 
 // Contact info
 const contactInfo = {
-  address: "123 Pet Care Avenue, Veterinary District, City 12345",
-  phone: "+1 (555) 123-4567",
-  email: "info@reneepetclinic.com",
-  whatsapp: "+15551234567",
-  hours: "Mon - Sat: 9:00 AM - 8:00 PM",
+  address: "Renee Vet Hospital, 30-31, 1st Floor, B K Circle, Kothnur Main Rd, Opp. MedPlus, 8th Phase, J. P. Nagar, Kothnur, Bengaluru, Karnataka – 560076",
+  phone: "+91 99720 36524",
+  email: "info@reneevethospital.com",
+  whatsapp: "919972036524",
+  hours: "Open 24 Hours (24/7 Emergency Care Available)",
 };
 
 // Navbar Component
@@ -134,11 +134,11 @@ const Navbar = () => {
           <a href="#home" className="flex items-center gap-3" data-testid="logo">
             <img 
               src="https://customer-assets.emergentagent.com/job_paw-care-premium/artifacts/xdgebrrt_ChatGPT%20Image%20Feb%2024%2C%202026%2C%2012_06_51%20PM.png" 
-              alt="Renee Pet Clinic Logo" 
+              alt="Renee Vet Hospital Logo" 
               className="w-12 h-12 object-contain"
             />
             <span className="text-xl font-bold text-[#1A1A1A]" style={{ fontFamily: 'Poppins, sans-serif' }}>
-              Renee Pet Clinic
+              Renee Vet Hospital
             </span>
           </a>
 
@@ -248,7 +248,7 @@ const HeroSection = () => {
             {/* Trust badges */}
             <div className="flex items-center gap-6 mt-10 pt-10 border-t border-gray-100">
               <div className="text-center">
-                <div className="text-2xl font-bold text-[#1E5BBF]">15+</div>
+                <div className="text-2xl font-bold text-[#1E5BBF]">7+</div>
                 <div className="text-sm text-[#64748B]">Years Experience</div>
               </div>
               <div className="w-px h-12 bg-gray-200" />
@@ -261,6 +261,15 @@ const HeroSection = () => {
                 <div className="text-2xl font-bold text-[#1E5BBF]">24/7</div>
                 <div className="text-sm text-[#64748B]">Emergency Care</div>
               </div>
+            </div>
+
+            {/* Google Rating */}
+            <div className="flex items-center gap-3 mt-6 bg-white rounded-full px-5 py-3 shadow-md w-fit">
+              <div className="flex items-center gap-1">
+                <span className="text-yellow-500 text-lg">★</span>
+                <span className="font-bold text-[#1A1A1A]">4.2</span>
+              </div>
+              <div className="text-sm text-[#64748B]">Based on 392+ Google Reviews</div>
             </div>
           </motion.div>
 
@@ -333,10 +342,10 @@ const AboutSection = () => {
               About Us
             </span>
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1A1A1A] mb-6" style={{ fontFamily: 'Poppins, sans-serif' }}>
-              About Renee Pet Clinic
+              About Renee Vet Hospital
             </h2>
             <p className="text-[#64748B] text-lg leading-relaxed mb-6">
-              At Renee Pet Clinic, we combine advanced medical expertise with
+              At Renee Vet Hospital, we combine advanced medical expertise with
               genuine compassion. Our experienced veterinary team provides
               comprehensive healthcare for dogs, cats, and small animals in a
               safe and stress-free environment.
@@ -795,16 +804,16 @@ const Footer = () => {
             <div className="flex items-center gap-3 mb-6">
               <img 
                 src="https://customer-assets.emergentagent.com/job_paw-care-premium/artifacts/xdgebrrt_ChatGPT%20Image%20Feb%2024%2C%202026%2C%2012_06_51%20PM.png" 
-                alt="Renee Pet Clinic Logo" 
+                alt="Renee Vet Hospital Logo" 
                 className="w-12 h-12 object-contain bg-white rounded-xl p-1"
               />
               <span className="text-xl font-bold" style={{ fontFamily: 'Poppins, sans-serif' }}>
-                Renee Pet Clinic
+                Renee Vet Hospital
               </span>
             </div>
             <p className="text-white/80 text-sm leading-relaxed">
               Providing compassionate veterinary care for your beloved pets
-              since 2010.
+              since 2018.
             </p>
           </div>
 
@@ -888,7 +897,7 @@ const Footer = () => {
         {/* Copyright */}
         <div className="border-t border-white/20 mt-12 pt-8 text-center">
           <p className="text-white/80 text-sm">
-            © 2026 Renee Pet Clinic. All Rights Reserved.
+            © 2026 Renee Vet Hospital. All Rights Reserved.
           </p>
         </div>
       </div>
