@@ -889,8 +889,11 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-[#1E5BBF] text-white py-16" data-testid="footer">
-      <div className="container-custom">
+    <footer className="bg-[#1E5BBF] text-white py-16 relative overflow-hidden" data-testid="footer">
+      {/* Decorative paw prints */}
+      <FooterPawDecorations />
+      
+      <div className="container-custom relative z-10">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Brand */}
           <div>
