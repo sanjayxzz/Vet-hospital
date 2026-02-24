@@ -1011,7 +1011,11 @@ const WhatsAppButton = () => {
       className="whatsapp-btn"
       data-testid="whatsapp-button"
     >
-      <MessageCircle className="w-7 h-7 text-white" />
+      <img 
+        src="https://customer-assets.emergentagent.com/job_paw-care-premium/artifacts/8n14cgej_WhatsApp_icon.png" 
+        alt="WhatsApp" 
+        className="w-full h-full object-contain"
+      />
     </a>
   );
 };
