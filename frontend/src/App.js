@@ -132,9 +132,11 @@ const Navbar = () => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <a href="#home" className="flex items-center gap-3" data-testid="logo">
-            <div className="w-10 h-10 rounded-xl bg-[#1E5BBF] flex items-center justify-center">
-              <Heart className="w-6 h-6 text-white" />
-            </div>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_paw-care-premium/artifacts/xdgebrrt_ChatGPT%20Image%20Feb%2024%2C%202026%2C%2012_06_51%20PM.png" 
+              alt="Renee Pet Clinic Logo" 
+              className="w-12 h-12 object-contain"
+            />
             <span className="text-xl font-bold text-[#1A1A1A]" style={{ fontFamily: 'Poppins, sans-serif' }}>
               Renee Pet Clinic
             </span>
@@ -791,9 +793,11 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center">
-                <Heart className="w-6 h-6 text-[#1E5BBF]" />
-              </div>
+              <img 
+                src="https://customer-assets.emergentagent.com/job_paw-care-premium/artifacts/xdgebrrt_ChatGPT%20Image%20Feb%2024%2C%202026%2C%2012_06_51%20PM.png" 
+                alt="Renee Pet Clinic Logo" 
+                className="w-12 h-12 object-contain bg-white rounded-xl p-1"
+              />
               <span className="text-xl font-bold" style={{ fontFamily: 'Poppins, sans-serif' }}>
                 Renee Pet Clinic
               </span>
