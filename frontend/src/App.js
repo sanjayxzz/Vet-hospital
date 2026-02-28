@@ -406,7 +406,7 @@ const HeroSection = () => {
             <div className="absolute top-0 md:top-4 left-0 md:-left-8 lg:-left-12 z-20 animate-float" style={{ animationDelay: '0s' }}>
               <div className="w-16 h-16 md:w-[72px] md:h-[72px] rounded-full border-4 border-white shadow-[0_10px_25px_rgba(0,0,0,0.08)] overflow-hidden bg-white">
                 <img
-                  src="https://images.unsplash.com/photo-1770928025300-8947c7cdc6f7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxib3hlciUyMGRvZyUyMGZhY2UlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzIyNzc4NDN8MA&ixlib=rb-4.1.0&q=85"
+                  src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=200&h=200&fit=crop&crop=face"
                   alt="Dog"
                   className="w-full h-full object-cover"
                 />
@@ -417,7 +417,7 @@ const HeroSection = () => {
             <div className="absolute top-8 md:top-12 right-0 md:-right-6 lg:-right-10 z-20 animate-float" style={{ animationDelay: '0.5s' }}>
               <div className="w-16 h-16 md:w-[72px] md:h-[72px] rounded-full border-4 border-white shadow-[0_10px_25px_rgba(0,0,0,0.08)] overflow-hidden bg-white">
                 <img
-                  src="https://images.unsplash.com/photo-1713466794310-c52c58f90d02?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwyfHxvcmFuZ2UlMjB0YWJieSUyMGNhdCUyMGZhY2UlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzIyNzc4NTF8MA&ixlib=rb-4.1.0&q=85"
+                  src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=200&h=200&fit=crop&crop=face"
                   alt="Cat"
                   className="w-full h-full object-cover"
                 />
@@ -428,7 +428,7 @@ const HeroSection = () => {
             <div className="absolute bottom-16 md:bottom-20 right-0 md:-right-4 lg:-right-8 z-20 animate-float" style={{ animationDelay: '1s' }}>
               <div className="w-16 h-16 md:w-[72px] md:h-[72px] rounded-full border-4 border-white shadow-[0_10px_25px_rgba(0,0,0,0.08)] overflow-hidden bg-white">
                 <img
-                  src="https://images.unsplash.com/photo-1693615774176-a5560f55ac49?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwxfHxnb2xkZW4lMjByZXRyaWV2ZXIlMjBwdXBweSUyMHNtaWxpbmclMjBoYXBweXxlbnwwfHx8fDE3NzIyNzc4NDR8MA&ixlib=rb-4.1.0&q=85"
+                  src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=200&h=200&fit=crop&crop=face"
                   alt="Golden Retriever"
                   className="w-full h-full object-cover"
                 />
