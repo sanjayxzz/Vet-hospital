@@ -795,78 +795,68 @@ const AppointmentSection = () => {
   };
 
   return (
-    <section id="appointment" className="py-20 md:py-32 bg-white relative overflow-hidden" data-testid="appointment-section">
+    <section id="appointment" className="py-20 md:py-32 bg-gradient-to-b from-white to-[#F0F7FF] relative overflow-hidden" data-testid="appointment-section">
       <div className="container-custom">
-        <div className="relative">
-          {/* Decorative Dog Accent - Left Side (Desktop) */}
-          <div className="hidden lg:block absolute left-0 top-1/2 -translate-y-1/2 -translate-x-8 z-10">
-            <div className="relative">
-              {/* Light blue circular background */}
-              <div className="absolute inset-0 w-[220px] h-[280px] bg-[#EAF2FF] rounded-[40px] -z-10 transform -rotate-6" />
-              
-              {/* Dog image */}
+        {/* Header - Centered */}
+        <motion.div {...fadeInUp} className="text-center mb-12">
+          <span className="inline-block px-4 py-2 bg-[#EAF2FF] text-[#1E5BBF] rounded-full text-sm font-medium mb-6">
+            Get Started
+          </span>
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1A1A1A] mb-4" style={{ fontFamily: 'Poppins, sans-serif' }}>
+            Book an Appointment Today
+          </h2>
+          <p className="text-[#64748B] text-lg">
+            Fill out the form below and we'll get back to you shortly.
+          </p>
+        </motion.div>
+
+        {/* Main Content - Side by Side */}
+        <div className="relative flex flex-col lg:flex-row items-center lg:items-start gap-8 lg:gap-0">
+          
+          {/* Left Side - Dog with Speech Bubble */}
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="relative lg:w-[45%] flex justify-center lg:justify-end lg:-mr-12 z-10"
+          >
+            {/* Light blue blob background */}
+            <div className="absolute w-[280px] h-[380px] md:w-[320px] md:h-[440px] lg:w-[380px] lg:h-[520px] bg-[#E8F1FC] rounded-[60%_40%_50%_50%/50%_50%_50%_50%] -left-8 top-12 lg:top-8" />
+            
+            {/* Dog Image */}
+            <div className="relative z-10">
               <img
-                src="https://images.unsplash.com/photo-1696341973404-1c4745b1248c?w=300&h=380&fit=crop&crop=center"
-                alt="Friendly white dog"
-                className="w-[200px] h-[260px] object-cover rounded-[20px] shadow-[0_25px_50px_rgba(0,0,0,0.08)]"
+                src="https://customer-assets.emergentagent.com/job_paw-care-premium/artifacts/vd18jnx7_ChatGPT%20Image%20Feb%2028%2C%202026%2C%2005_13_55%20PM.png"
+                alt="Happy singing dog"
+                className="w-[280px] h-[380px] md:w-[320px] md:h-[440px] lg:w-[380px] lg:h-[520px] object-contain"
               />
               
               {/* Speech Bubble */}
-              <div className="absolute -top-2 -right-16 bg-white px-4 py-2.5 rounded-[18px] shadow-[0_8px_24px_rgba(0,0,0,0.08)]">
-                <p className="text-[#1E5BBF] font-medium text-sm whitespace-nowrap">Hurry up, human.</p>
+              <div className="absolute top-8 md:top-12 right-0 md:-right-4 lg:right-4 bg-white px-5 py-3 rounded-[20px] shadow-[0_8px_30px_rgba(0,0,0,0.08)] z-20">
+                <p className="text-[#1E5BBF] font-semibold text-base md:text-lg whitespace-nowrap">Hurry up, human.</p>
                 {/* Bubble tail */}
-                <div className="absolute bottom-0 left-4 transform translate-y-2">
-                  <div className="w-0 h-0 border-l-[8px] border-l-transparent border-r-[8px] border-r-transparent border-t-[10px] border-t-white" />
+                <div className="absolute -bottom-2 left-6">
+                  <div className="w-0 h-0 border-l-[10px] border-l-transparent border-r-[10px] border-r-transparent border-t-[12px] border-t-white" style={{ filter: 'drop-shadow(0 2px 2px rgba(0,0,0,0.05))' }} />
                 </div>
               </div>
             </div>
-          </div>
+          </motion.div>
 
-          {/* Mobile Dog Accent */}
-          <div className="lg:hidden flex flex-col items-center mb-8">
-            <div className="relative">
-              {/* Light blue background */}
-              <div className="absolute inset-0 w-[160px] h-[200px] bg-[#EAF2FF] rounded-[30px] -z-10 transform -rotate-3 left-1/2 -translate-x-1/2" />
-              
-              {/* Dog image */}
-              <img
-                src="https://images.unsplash.com/photo-1696341973404-1c4745b1248c?w=200&h=250&fit=crop&crop=center"
-                alt="Friendly white dog"
-                className="w-[140px] h-[180px] object-cover rounded-[16px] shadow-[0_20px_40px_rgba(0,0,0,0.08)] mx-auto"
-              />
-            </div>
-            
-            {/* Speech Bubble - Mobile */}
-            <div className="bg-white px-4 py-2 rounded-[16px] shadow-[0_6px_20px_rgba(0,0,0,0.06)] mt-3">
-              <p className="text-[#1E5BBF] font-medium text-sm">Hurry up, human.</p>
-            </div>
-          </div>
-
-          <div className="max-w-3xl mx-auto lg:ml-auto lg:mr-0 lg:max-w-2xl">
-            {/* Header */}
-            <motion.div {...fadeInUp} className="text-center mb-12">
-              <span className="inline-block px-4 py-2 bg-[#EAF2FF] text-[#1E5BBF] rounded-full text-sm font-medium mb-6">
-                Get Started
-              </span>
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1A1A1A] mb-4" style={{ fontFamily: 'Poppins, sans-serif' }}>
-                Book an Appointment Today
-              </h2>
-              <p className="text-[#64748B] text-lg">
-                Fill out the form below and we'll get back to you shortly.
-              </p>
-            </motion.div>
-
-            {/* Form */}
-            <motion.form
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: 0.1 }}
+          {/* Right Side - Form */}
+          <motion.div
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.1 }}
+            className="lg:w-[55%] w-full"
+          >
+            <form
               onSubmit={handleSubmit(onSubmit)}
-              className="bg-[#F8FAFC] rounded-3xl p-8 md:p-12"
+              className="bg-white/80 backdrop-blur-sm rounded-3xl p-6 md:p-10 shadow-[0_20px_60px_rgba(0,0,0,0.06)] border border-gray-100"
               data-testid="appointment-form"
             >
-              <div className="grid md:grid-cols-2 gap-6">
+              <div className="grid md:grid-cols-2 gap-5">
                 {/* Full Name */}
                 <div>
                   <label className="block text-sm font-medium text-[#1A1A1A] mb-2">
@@ -995,7 +985,7 @@ const AppointmentSection = () => {
                   <Textarea
                     {...register("message")}
                     placeholder="Tell us about your pet or any specific concerns..."
-                    className="form-input min-h-[120px]"
+                    className="form-input min-h-[100px]"
                     data-testid="input-message"
                   />
                 </div>
@@ -1003,14 +993,14 @@ const AppointmentSection = () => {
 
               <Button
                 type="submit"
-                className="btn-primary w-full mt-8"
+                className="w-full md:w-auto md:px-12 mt-6 bg-[#1E5BBF] hover:bg-[#164A99] text-white py-3 rounded-full font-medium transition-colors"
                 disabled={isSubmitting}
                 data-testid="submit-appointment"
               >
-                {isSubmitting ? "Booking..." : "Book Appointment"}
+                {isSubmitting ? "Submitting..." : "Submit Appointment"}
               </Button>
-            </motion.form>
-          </div>
+            </form>
+          </motion.div>
         </div>
       </div>
     </section>
