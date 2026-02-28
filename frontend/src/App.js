@@ -715,50 +715,167 @@ const ServicesSection = () => {
   );
 };
 
-// Why Choose Us Section
+// Why Choose Us Section - Orbital Design
 const WhyChooseUsSection = () => {
+  const orbitItems = [
+    { icon: Users, label: "Experienced\nVeterinary Team", position: "top" },
+    { icon: Award, label: "Modern\nEquipment", position: "right" },
+    { icon: Heart, label: "Compassionate\nCare", position: "bottom-right" },
+    { icon: DollarSign, label: "Transparent\nPricing", position: "left" },
+  ];
+
+  const infoCards = [
+    { text: "We provide", bold: "advanced medical treatment 24/7", color: "yellow" },
+    { text: "We are equipped with the", bold: "Best State-of-the-art facilities", color: "blue" },
+    { text: "Diagnose and treat a", bold: "wide range of health conditions", color: "yellow" },
+  ];
+
   return (
-    <section className="py-20 md:py-32 bg-[#EAF2FF]" data-testid="why-choose-us-section">
-      <div className="container-custom">
+    <section className="py-20 md:py-28 bg-gradient-to-b from-[#F8FBFF] to-white relative overflow-hidden" data-testid="why-choose-us-section">
+      {/* Subtle paw pattern */}
+      <div className="absolute inset-0 paw-pattern opacity-30" />
+      
+      <div className="container-custom relative z-10">
         {/* Header */}
         <motion.div {...fadeInUp} className="text-center mb-16">
-          <span className="inline-block px-4 py-2 bg-white text-[#1E5BBF] rounded-full text-sm font-medium mb-6">
-            Why Choose Us
-          </span>
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1A1A1A] mb-4" style={{ fontFamily: 'Poppins, sans-serif' }}>
-            The Renee Difference
+            Why Choose Renee Vet Hospital?
           </h2>
-          <p className="text-[#64748B] text-lg max-w-2xl mx-auto">
-            Experience the best veterinary care with our dedicated team and
-            modern facilities.
+          <p className="text-[#64748B] text-base md:text-lg max-w-2xl mx-auto mb-8">
+            We're committed to giving your pets extraordinary care with love, safety, and modern facilities.
           </p>
+          
+          {/* Pill Badges */}
+          <div className="flex flex-wrap justify-center gap-4">
+            <div className="flex items-center gap-2 bg-white px-5 py-2.5 rounded-full shadow-[0_4px_20px_rgba(0,0,0,0.06)]">
+              <span className="text-yellow-500 text-lg">★</span>
+              <span className="font-semibold text-[#1A1A1A]">4.2</span>
+              <svg viewBox="0 0 24 24" className="w-5 h-5">
+                <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+                <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+              </svg>
+              <span className="text-[#64748B] text-sm">392+ Ratings</span>
+            </div>
+            <div className="flex items-center gap-2 bg-white px-5 py-2.5 rounded-full shadow-[0_4px_20px_rgba(0,0,0,0.06)]">
+              <span className="font-semibold text-[#1A1A1A]">10K+</span>
+              <span className="text-[#64748B] text-sm">Happy Pet Parents</span>
+            </div>
+          </div>
         </motion.div>
 
-        {/* Features Grid */}
-        <motion.div
-          variants={staggerContainer}
-          initial="initial"
-          whileInView="whileInView"
-          viewport={{ once: true }}
-          className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"
-        >
-          {features.map((feature, index) => (
-            <motion.div
-              key={index}
-              variants={fadeInUp}
-              className="feature-card"
-              data-testid={`feature-card-${index}`}
-            >
-              <div className="w-16 h-16 rounded-2xl bg-[#1E5BBF] flex items-center justify-center mx-auto mb-6">
-                <feature.icon className="w-8 h-8 text-white" />
+        {/* Main Content */}
+        <div className="flex flex-col lg:flex-row items-center justify-center gap-8 lg:gap-16">
+          
+          {/* Left Side - Orbital Layout */}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="relative w-[340px] h-[400px] md:w-[400px] md:h-[480px]"
+          >
+            {/* Orbital Circle (dotted) */}
+            <div className="absolute inset-8 md:inset-10 border-2 border-dashed border-[#1E5BBF]/30 rounded-full" />
+            
+            {/* Center Dog Image */}
+            <div className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 z-10">
+              <div className="relative">
+                {/* Blue oval frame */}
+                <div className="w-[140px] h-[180px] md:w-[160px] md:h-[200px] bg-gradient-to-b from-[#1E5BBF] to-[#164A99] rounded-[50%] flex items-end justify-center overflow-hidden">
+                  <img
+                    src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=200&h=250&fit=crop&crop=face"
+                    alt="Cute dog doctor"
+                    className="w-[120px] h-[150px] md:w-[140px] md:h-[180px] object-cover object-top"
+                  />
+                </div>
+                {/* Curved text */}
+                <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 whitespace-nowrap">
+                  <p className="text-[#1E5BBF] font-medium text-sm italic" style={{ fontFamily: 'cursive' }}>
+                    And Lots of Love
+                  </p>
+                </div>
               </div>
-              <h3 className="text-lg font-semibold text-[#1A1A1A] mb-2" style={{ fontFamily: 'Poppins, sans-serif' }}>
-                {feature.title}
-              </h3>
-              <p className="text-[#64748B] text-sm">{feature.description}</p>
-            </motion.div>
-          ))}
-        </motion.div>
+            </div>
+
+            {/* Orbit Item - Top */}
+            <div className="absolute top-0 left-1/2 transform -translate-x-1/2 flex flex-col items-center">
+              <div className="w-14 h-14 md:w-16 md:h-16 bg-[#FFF9E6] border-2 border-[#FFE082] rounded-2xl flex items-center justify-center mb-2">
+                <Users className="w-7 h-7 md:w-8 md:h-8 text-[#F9A825]" />
+              </div>
+              <p className="text-xs md:text-sm text-center text-[#1A1A1A] font-medium leading-tight">Experienced<br/>Veterinary Team</p>
+            </div>
+
+            {/* Orbit Item - Right */}
+            <div className="absolute top-1/2 right-0 transform -translate-y-1/2 flex flex-col items-center">
+              <div className="w-14 h-14 md:w-16 md:h-16 bg-[#FFF9E6] border-2 border-[#FFE082] rounded-2xl flex items-center justify-center mb-2">
+                <Award className="w-7 h-7 md:w-8 md:h-8 text-[#F9A825]" />
+              </div>
+              <p className="text-xs md:text-sm text-center text-[#1A1A1A] font-medium leading-tight">Modern<br/>Equipment</p>
+            </div>
+
+            {/* Orbit Item - Bottom Right */}
+            <div className="absolute bottom-4 right-8 flex flex-col items-center">
+              <div className="w-14 h-14 md:w-16 md:h-16 bg-[#FFF9E6] border-2 border-[#FFE082] rounded-2xl flex items-center justify-center mb-2">
+                <Heart className="w-7 h-7 md:w-8 md:h-8 text-[#F9A825]" />
+              </div>
+              <p className="text-xs md:text-sm text-center text-[#1A1A1A] font-medium leading-tight">Compassionate<br/>Care</p>
+            </div>
+
+            {/* Orbit Item - Left */}
+            <div className="absolute top-1/2 left-0 transform -translate-y-1/2 flex flex-col items-center">
+              <div className="w-14 h-14 md:w-16 md:h-16 bg-[#FFF9E6] border-2 border-[#FFE082] rounded-2xl flex items-center justify-center mb-2">
+                <DollarSign className="w-7 h-7 md:w-8 md:h-8 text-[#F9A825]" />
+              </div>
+              <p className="text-xs md:text-sm text-center text-[#1A1A1A] font-medium leading-tight">Transparent<br/>Pricing</p>
+            </div>
+          </motion.div>
+
+          {/* Right Side - Tilted Info Cards */}
+          <motion.div
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+            className="relative flex flex-col gap-5 lg:gap-6"
+          >
+            {/* Decorative paw */}
+            <div className="absolute -top-4 right-0 opacity-20">
+              <PawPrint className="w-12 h-12" style={{ fill: '#4F86F7' }} />
+            </div>
+
+            {/* Card 1 - Yellow, tilted right */}
+            <div className="relative">
+              <div className="bg-[#FFF9E6] border border-[#FFE082] rounded-2xl px-6 py-5 max-w-[280px] shadow-[0_8px_24px_rgba(0,0,0,0.06)] transform rotate-[-3deg] hover:rotate-0 transition-transform">
+                <p className="text-[#1A1A1A] text-sm md:text-base">
+                  We provide <span className="font-bold">advanced medical treatment 24/7</span>
+                </p>
+              </div>
+              <div className="absolute -left-2 top-1/2 transform -translate-y-1/2 w-3 h-3 rounded-full border-2 border-[#1E5BBF] bg-white" />
+            </div>
+
+            {/* Card 2 - Blue, tilted left */}
+            <div className="relative ml-8">
+              <div className="bg-[#E8F4FD] border border-[#B3D9F7] rounded-2xl px-6 py-5 max-w-[280px] shadow-[0_8px_24px_rgba(0,0,0,0.06)] transform rotate-[2deg] hover:rotate-0 transition-transform">
+                <p className="text-[#1A1A1A] text-sm md:text-base">
+                  We are equipped with the <span className="font-bold">Best State-of-the-art facilities</span>
+                </p>
+              </div>
+              <div className="absolute -left-2 top-1/2 transform -translate-y-1/2 w-3 h-3 rounded-full border-2 border-[#1E5BBF] bg-white" />
+            </div>
+
+            {/* Card 3 - Yellow, tilted right */}
+            <div className="relative ml-4">
+              <div className="bg-[#FFF9E6] border border-[#FFE082] rounded-2xl px-6 py-5 max-w-[280px] shadow-[0_8px_24px_rgba(0,0,0,0.06)] transform rotate-[-2deg] hover:rotate-0 transition-transform">
+                <p className="text-[#1A1A1A] text-sm md:text-base">
+                  Diagnose and treat a <span className="font-bold">wide range of health conditions</span>
+                </p>
+              </div>
+              <div className="absolute -left-2 top-1/2 transform -translate-y-1/2 w-3 h-3 rounded-full border-2 border-[#1E5BBF] bg-white" />
+            </div>
+          </motion.div>
+        </div>
       </div>
     </section>
   );
