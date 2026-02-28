@@ -822,18 +822,13 @@ const AppointmentSection = () => {
             className="relative flex flex-col items-center lg:items-end"
           >
             {/* Soft blue circle background */}
-            <div className="absolute w-[260px] h-[260px] md:w-[300px] md:h-[300px] bg-[#EAF2FF] rounded-full -z-10 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 blur-[2px]" />
+            <div className="absolute w-[280px] h-[320px] md:w-[320px] md:h-[380px] bg-[#EAF2FF] rounded-full -z-10 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 blur-[2px]" />
             
-            {/* Text label */}
-            <div className="bg-white px-5 py-2.5 rounded-full shadow-[0_4px_16px_rgba(0,0,0,0.06)] mb-4 z-10">
-              <p className="text-[#1E5BBF] font-medium text-base">Hurry up, human.</p>
-            </div>
-            
-            {/* Dog Image */}
+            {/* Dog Image with speech bubble included */}
             <img
-              src="https://images.unsplash.com/photo-1701346735105-d8fedc0f2508?w=400&h=400&fit=crop&crop=face"
-              alt="Happy white fluffy dog"
-              className="w-[200px] h-[220px] md:w-[240px] md:h-[260px] object-cover rounded-3xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]"
+              src="https://customer-assets.emergentagent.com/job_paw-care-premium/artifacts/iji2itkk_ChatGPT%20Image%20Feb%2028%2C%202026%2C%2005_16_11%20PM.png"
+              alt="Happy singing dog saying Hurry up human"
+              className="w-[280px] h-[340px] md:w-[320px] md:h-[400px] object-contain"
             />
           </motion.div>
 
