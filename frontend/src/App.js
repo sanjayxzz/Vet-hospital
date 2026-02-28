@@ -366,35 +366,84 @@ const HeroSection = () => {
             </div>
           </motion.div>
 
-          {/* Hero Image */}
+          {/* Hero Visual Composition */}
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="relative"
+            className="relative flex items-center justify-center"
           >
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl">
-              <img
-                src="https://images.pexels.com/photos/8736417/pexels-photo-8736417.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-                alt="Veterinarian caring for a pet"
-                className="w-full h-[500px] object-cover"
-                data-testid="hero-image"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#1E5BBF]/20 to-transparent" />
+            {/* Yellow Blob Background */}
+            <div className="absolute w-[380px] h-[450px] md:w-[420px] md:h-[500px] lg:w-[480px] lg:h-[560px]">
+              <svg viewBox="0 0 400 480" className="w-full h-full" preserveAspectRatio="none">
+                <path
+                  d="M320,60 C380,100 400,180 390,260 C380,340 340,420 260,460 C180,500 80,480 40,400 C0,320 20,200 80,120 C140,40 260,20 320,60 Z"
+                  fill="#F4C430"
+                  opacity="0.9"
+                />
+              </svg>
+              {/* Paw icon inside blob */}
+              <div className="absolute top-[25%] left-[15%] opacity-30">
+                <PawPrint className="w-12 h-12" style={{ fill: '#FFFFFF' }} />
+              </div>
+              <div className="absolute bottom-[20%] left-[10%] opacity-40">
+                <PawPrint className="w-16 h-16" style={{ fill: '#FFFFFF' }} />
+              </div>
             </div>
 
-            {/* Floating card */}
-            <div className="absolute -bottom-6 -left-6 bg-white rounded-2xl p-4 shadow-xl animate-float hidden lg:block">
-              <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center">
-                  <Shield className="w-6 h-6 text-green-600" />
-                </div>
-                <div>
-                  <div className="font-semibold text-[#1A1A1A]">Certified</div>
-                  <div className="text-sm text-[#64748B]">Veterinary Clinic</div>
-                </div>
+            {/* Main Doctor + Pet Image */}
+            <div className="relative z-10 mt-4">
+              <img
+                src="https://images.unsplash.com/photo-1770836037793-95bdbf190f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHx2ZXRlcmluYXJpYW4lMjBkb2N0b3IlMjB3b21hbiUyMHBldCUyMGRvZyUyMGNsaW5pY3xlbnwwfHx8fDE3NzIyNzc4NTF8MA&ixlib=rb-4.1.0&q=85"
+                alt="Veterinarian caring for a pet"
+                className="w-[320px] h-[400px] md:w-[360px] md:h-[450px] lg:w-[400px] lg:h-[500px] object-cover object-top rounded-3xl"
+                data-testid="hero-image"
+              />
+            </div>
+
+            {/* Floating Pet Circle 1 - Top Left (Dog) */}
+            <div className="absolute top-0 md:top-4 left-0 md:-left-8 lg:-left-12 z-20 animate-float" style={{ animationDelay: '0s' }}>
+              <div className="w-16 h-16 md:w-[72px] md:h-[72px] rounded-full border-4 border-white shadow-[0_10px_25px_rgba(0,0,0,0.08)] overflow-hidden bg-white">
+                <img
+                  src="https://images.unsplash.com/photo-1770928025300-8947c7cdc6f7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxib3hlciUyMGRvZyUyMGZhY2UlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzIyNzc4NDN8MA&ixlib=rb-4.1.0&q=85"
+                  alt="Dog"
+                  className="w-full h-full object-cover"
+                />
               </div>
+            </div>
+
+            {/* Floating Pet Circle 2 - Top Right (Cat) */}
+            <div className="absolute top-8 md:top-12 right-0 md:-right-6 lg:-right-10 z-20 animate-float" style={{ animationDelay: '0.5s' }}>
+              <div className="w-16 h-16 md:w-[72px] md:h-[72px] rounded-full border-4 border-white shadow-[0_10px_25px_rgba(0,0,0,0.08)] overflow-hidden bg-white">
+                <img
+                  src="https://images.unsplash.com/photo-1713466794310-c52c58f90d02?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwyfHxvcmFuZ2UlMjB0YWJieSUyMGNhdCUyMGZhY2UlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzIyNzc4NTF8MA&ixlib=rb-4.1.0&q=85"
+                  alt="Cat"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+
+            {/* Floating Pet Circle 3 - Bottom Right (Golden Retriever) */}
+            <div className="absolute bottom-16 md:bottom-20 right-0 md:-right-4 lg:-right-8 z-20 animate-float" style={{ animationDelay: '1s' }}>
+              <div className="w-16 h-16 md:w-[72px] md:h-[72px] rounded-full border-4 border-white shadow-[0_10px_25px_rgba(0,0,0,0.08)] overflow-hidden bg-white">
+                <img
+                  src="https://images.unsplash.com/photo-1693615774176-a5560f55ac49?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwxfHxnb2xkZW4lMjByZXRyaWV2ZXIlMjBwdXBweSUyMHNtaWxpbmclMjBoYXBweXxlbnwwfHx8fDE3NzIyNzc4NDR8MA&ixlib=rb-4.1.0&q=85"
+                  alt="Golden Retriever"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+
+            {/* Decorative Paw Prints around blob */}
+            <div className="absolute -top-4 left-1/4 opacity-[0.15]">
+              <PawPrint className="w-8 h-8" style={{ fill: '#4F86F7', transform: 'rotate(-15deg)' }} />
+            </div>
+            <div className="absolute top-1/3 -left-8 opacity-[0.12] hidden lg:block">
+              <PawPrint className="w-10 h-10" style={{ fill: '#4F86F7', transform: 'rotate(20deg)' }} />
+            </div>
+            <div className="absolute bottom-12 -left-4 opacity-[0.18] hidden md:block">
+              <PawPrint className="w-7 h-7" style={{ fill: '#4F86F7', transform: 'rotate(-25deg)' }} />
             </div>
           </motion.div>
         </div>
