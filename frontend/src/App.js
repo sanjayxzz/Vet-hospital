@@ -795,10 +795,10 @@ const AppointmentSection = () => {
   };
 
   return (
-    <section id="appointment" className="py-20 md:py-32 bg-gradient-to-b from-white to-[#F0F7FF] relative overflow-hidden" data-testid="appointment-section">
+    <section id="appointment" className="py-20 md:py-28 bg-gradient-to-b from-white to-[#F5F9FF] relative overflow-hidden" data-testid="appointment-section">
       <div className="container-custom">
         {/* Header - Centered */}
-        <motion.div {...fadeInUp} className="text-center mb-12">
+        <motion.div {...fadeInUp} className="text-center mb-14">
           <span className="inline-block px-4 py-2 bg-[#EAF2FF] text-[#1E5BBF] rounded-full text-sm font-medium mb-6">
             Get Started
           </span>
@@ -810,50 +810,44 @@ const AppointmentSection = () => {
           </p>
         </motion.div>
 
-        {/* Main Content - Side by Side */}
-        <div className="relative flex flex-col lg:flex-row items-center lg:items-start gap-8 lg:gap-0">
+        {/* Main Content - Clean Split Layout */}
+        <div className="flex flex-col lg:flex-row items-center justify-center gap-8 lg:gap-12">
           
-          {/* Left Side - Dog with Speech Bubble */}
+          {/* Left Side - Dog with Text (Clean) */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="relative lg:w-[45%] flex justify-center lg:justify-end lg:-mr-12 z-10"
+            className="relative flex flex-col items-center lg:items-end"
           >
-            {/* Light blue blob background */}
-            <div className="absolute w-[280px] h-[380px] md:w-[320px] md:h-[440px] lg:w-[380px] lg:h-[520px] bg-[#E8F1FC] rounded-[60%_40%_50%_50%/50%_50%_50%_50%] -left-8 top-12 lg:top-8" />
+            {/* Soft blue circle background */}
+            <div className="absolute w-[260px] h-[260px] md:w-[300px] md:h-[300px] bg-[#EAF2FF] rounded-full -z-10 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 blur-[2px]" />
+            
+            {/* Text label */}
+            <div className="bg-white px-5 py-2.5 rounded-full shadow-[0_4px_16px_rgba(0,0,0,0.06)] mb-4 z-10">
+              <p className="text-[#1E5BBF] font-medium text-base">Hurry up, human.</p>
+            </div>
             
             {/* Dog Image */}
-            <div className="relative z-10">
-              <img
-                src="https://customer-assets.emergentagent.com/job_paw-care-premium/artifacts/vd18jnx7_ChatGPT%20Image%20Feb%2028%2C%202026%2C%2005_13_55%20PM.png"
-                alt="Happy singing dog"
-                className="w-[280px] h-[380px] md:w-[320px] md:h-[440px] lg:w-[380px] lg:h-[520px] object-contain"
-              />
-              
-              {/* Speech Bubble */}
-              <div className="absolute top-8 md:top-12 right-0 md:-right-4 lg:right-4 bg-white px-5 py-3 rounded-[20px] shadow-[0_8px_30px_rgba(0,0,0,0.08)] z-20">
-                <p className="text-[#1E5BBF] font-semibold text-base md:text-lg whitespace-nowrap">Hurry up, human.</p>
-                {/* Bubble tail */}
-                <div className="absolute -bottom-2 left-6">
-                  <div className="w-0 h-0 border-l-[10px] border-l-transparent border-r-[10px] border-r-transparent border-t-[12px] border-t-white" style={{ filter: 'drop-shadow(0 2px 2px rgba(0,0,0,0.05))' }} />
-                </div>
-              </div>
-            </div>
+            <img
+              src="https://images.unsplash.com/photo-1701346735105-d8fedc0f2508?w=400&h=400&fit=crop&crop=face"
+              alt="Happy white fluffy dog"
+              className="w-[200px] h-[220px] md:w-[240px] md:h-[260px] object-cover rounded-3xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]"
+            />
           </motion.div>
 
-          {/* Right Side - Form */}
+          {/* Right Side - Appointment Form */}
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="lg:w-[55%] w-full"
+            className="w-full max-w-xl"
           >
             <form
               onSubmit={handleSubmit(onSubmit)}
-              className="bg-white/80 backdrop-blur-sm rounded-3xl p-6 md:p-10 shadow-[0_20px_60px_rgba(0,0,0,0.06)] border border-gray-100"
+              className="bg-white rounded-3xl p-6 md:p-10 shadow-[0_10px_40px_rgba(0,0,0,0.04)] border border-gray-50"
               data-testid="appointment-form"
             >
               <div className="grid md:grid-cols-2 gap-5">
