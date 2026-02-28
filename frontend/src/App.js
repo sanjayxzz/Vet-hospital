@@ -813,13 +813,6 @@ const WhyChooseUsSection = () => {
                     className="w-full h-full object-cover"
                   />
                 </div>
-                
-                {/* Curved text below */}
-                <div className="absolute -bottom-10 left-1/2 transform -translate-x-1/2 whitespace-nowrap">
-                  <p className="text-[#1E5BBF] font-medium text-sm italic tracking-wide" style={{ fontFamily: 'Georgia, serif' }}>
-                    And Lots of Love
-                  </p>
-                </div>
               </div>
 
               {/* Orbit Item - Top (12 o'clock) - Exactly centered horizontally */}
