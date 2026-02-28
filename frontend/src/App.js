@@ -395,8 +395,8 @@ const HeroSection = () => {
             {/* Main Doctor + Pet Image */}
             <div className="relative z-10 mt-4">
               <img
-                src="https://images.unsplash.com/photo-1770836037793-95bdbf190f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHx2ZXRlcmluYXJpYW4lMjBkb2N0b3IlMjB3b21hbiUyMHBldCUyMGRvZyUyMGNsaW5pY3xlbnwwfHx8fDE3NzIyNzc4NTF8MA&ixlib=rb-4.1.0&q=85"
-                alt="Veterinarian caring for a pet"
+                src="https://customer-assets.emergentagent.com/job_paw-care-premium/artifacts/7axi0rdo_female-veterinarian-holding-happy-dog-600nw-2624687769.webp"
+                alt="Veterinarian caring for pets"
                 className="w-[320px] h-[400px] md:w-[360px] md:h-[450px] lg:w-[400px] lg:h-[500px] object-cover object-top rounded-3xl"
                 data-testid="hero-image"
               />
