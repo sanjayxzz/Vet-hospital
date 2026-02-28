@@ -497,9 +497,13 @@ const GoogleReviewsSection = () => {
               {/* Card Header */}
               <div className="flex items-center justify-between mb-5">
                 <div className="flex items-center gap-3">
-                  {/* Avatar */}
-                  <div className="w-11 h-11 rounded-full bg-gradient-to-br from-[#1E5BBF] to-[#4F86F7] flex items-center justify-center text-white font-semibold text-lg">
-                    {review.avatar}
+                  {/* Avatar - Dog Image */}
+                  <div className="w-14 h-14 rounded-full overflow-hidden border-[3px] border-white shadow-[0_6px_18px_rgba(30,91,191,0.15)] flex-shrink-0">
+                    <img 
+                      src={review.avatar}
+                      alt={`${review.name}'s pet`}
+                      className="w-full h-full object-cover"
+                    />
                   </div>
                   {/* Name */}
                   <span className="font-semibold text-[#1A1A1A]">{review.name}</span>
