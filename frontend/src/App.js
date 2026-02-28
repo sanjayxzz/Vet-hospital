@@ -824,17 +824,6 @@ const AppointmentSection = () => {
             {/* Light blue blob background */}
             <div className="absolute w-[300px] h-[400px] md:w-[350px] md:h-[480px] bg-[#E8F1FC] rounded-[50%_50%_50%_50%/40%_40%_60%_60%] -z-10 left-1/2 lg:left-0 transform -translate-x-1/2 lg:translate-x-0 lg:-left-8 top-0" />
             
-            {/* Speech bubble text */}
-            <div className="relative z-10 mb-2 ml-0 lg:ml-24">
-              <div className="bg-white/90 backdrop-blur-sm px-6 py-3 rounded-[24px] shadow-[0_4px_20px_rgba(0,0,0,0.06)] inline-block">
-                <p className="text-[#1E5BBF] font-medium text-lg">Hurry up, human.</p>
-              </div>
-              {/* Bubble tail */}
-              <div className="absolute -bottom-2 left-8">
-                <div className="w-0 h-0 border-l-[10px] border-l-transparent border-r-[10px] border-r-transparent border-t-[12px] border-t-white/90" />
-              </div>
-            </div>
-            
             {/* Dog Image */}
             <img
               src="https://customer-assets.emergentagent.com/job_paw-care-premium/artifacts/iji2itkk_ChatGPT%20Image%20Feb%2028%2C%202026%2C%2005_16_11%20PM.png"
