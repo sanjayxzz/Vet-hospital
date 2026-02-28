@@ -837,7 +837,7 @@ const AppointmentSection = () => {
             
             {/* Dog Image */}
             <img
-              src="https://customer-assets.emergentagent.com/job_paw-care-premium/artifacts/bktup9ur_ChatGPT%20Image%20Feb%2028%2C%202026%2C%2005_26_56%20PM.png"
+              src="https://customer-assets.emergentagent.com/job_paw-care-premium/artifacts/iji2itkk_ChatGPT%20Image%20Feb%2028%2C%202026%2C%2005_16_11%20PM.png"
               alt="Happy singing dog with microphone"
               className="w-[280px] h-[380px] md:w-[320px] md:h-[440px] lg:w-[360px] lg:h-[480px] object-contain relative z-10"
             />
