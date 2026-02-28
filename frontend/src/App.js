@@ -753,7 +753,7 @@ const WhyChooseUsSection = () => {
         </motion.div>
 
         {/* Main Content - 50/50 Split */}
-        <div className="grid lg:grid-cols-2 gap-8 lg:gap-4 items-center">
+        <div className="grid lg:grid-cols-2 gap-8 items-center max-w-5xl mx-auto">
           
           {/* Left Side - Orbital Layout */}
           <motion.div
@@ -761,19 +761,52 @@ const WhyChooseUsSection = () => {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="relative flex justify-center"
+            className="flex justify-center"
           >
-            <div className="relative w-[320px] h-[400px] md:w-[380px] md:h-[460px]">
-              {/* Dotted Circle */}
-              <div className="absolute inset-[50px] md:inset-[60px] border-2 border-dashed border-[#4F86F7]/40 rounded-full" />
+            <div className="relative" style={{ width: '380px', height: '380px' }}>
+              {/* Dotted Circle - Perfectly centered */}
+              <div 
+                className="absolute border-2 border-dashed border-[#4F86F7]/40 rounded-full"
+                style={{
+                  width: '280px',
+                  height: '280px',
+                  left: '50%',
+                  top: '50%',
+                  transform: 'translate(-50%, -50%)'
+                }}
+              />
               
-              {/* Center - Dog with Blue Blob */}
-              <div className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 z-10">
+              {/* Center - Dog with Blue Blob - Perfectly centered */}
+              <div 
+                className="absolute z-10"
+                style={{
+                  left: '50%',
+                  top: '50%',
+                  transform: 'translate(-50%, -50%)'
+                }}
+              >
                 {/* Blue blob background */}
-                <div className="absolute -inset-4 bg-gradient-to-b from-[#1E5BBF] to-[#164A99] rounded-[50%_50%_50%_50%/45%_45%_55%_55%] w-[150px] h-[190px] md:w-[170px] md:h-[210px]" />
+                <div 
+                  className="absolute bg-gradient-to-b from-[#1E5BBF] to-[#164A99]"
+                  style={{
+                    width: '140px',
+                    height: '180px',
+                    borderRadius: '50% 50% 50% 50% / 45% 45% 55% 55%',
+                    left: '50%',
+                    top: '50%',
+                    transform: 'translate(-50%, -50%)'
+                  }}
+                />
                 
                 {/* Dog Image */}
-                <div className="relative w-[140px] h-[180px] md:w-[160px] md:h-[200px] overflow-hidden rounded-[50%_50%_50%_50%/45%_45%_55%_55%]">
+                <div 
+                  className="relative overflow-hidden"
+                  style={{
+                    width: '130px',
+                    height: '170px',
+                    borderRadius: '50% 50% 50% 50% / 45% 45% 55% 55%'
+                  }}
+                >
                   <img
                     src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=200&h=280&fit=crop&crop=face"
                     alt="Cute dog"
@@ -782,43 +815,71 @@ const WhyChooseUsSection = () => {
                 </div>
                 
                 {/* Curved text below */}
-                <div className="absolute -bottom-8 left-1/2 transform -translate-x-1/2 whitespace-nowrap">
+                <div className="absolute -bottom-10 left-1/2 transform -translate-x-1/2 whitespace-nowrap">
                   <p className="text-[#1E5BBF] font-medium text-sm italic tracking-wide" style={{ fontFamily: 'Georgia, serif' }}>
                     And Lots of Love
                   </p>
                 </div>
               </div>
 
-              {/* Orbit Item - Top (12 o'clock) */}
-              <div className="absolute top-0 left-1/2 transform -translate-x-1/2 flex flex-col items-center">
-                <div className="w-14 h-14 md:w-16 md:h-16 bg-[#FFFBEB] border-2 border-[#FDE68A] rounded-xl flex items-center justify-center shadow-sm">
-                  <Users className="w-6 h-6 md:w-7 md:h-7 text-[#D97706]" />
+              {/* Orbit Item - Top (12 o'clock) - Exactly centered horizontally */}
+              <div 
+                className="absolute flex flex-col items-center"
+                style={{
+                  left: '50%',
+                  top: '0',
+                  transform: 'translateX(-50%)'
+                }}
+              >
+                <div className="w-14 h-14 bg-[#FFFBEB] border-2 border-[#FDE68A] rounded-xl flex items-center justify-center shadow-sm">
+                  <Users className="w-6 h-6 text-[#D97706]" />
                 </div>
-                <p className="text-xs md:text-sm text-center text-[#1A1A1A] font-medium mt-2 leading-tight">Experienced<br/>Veterinary Team</p>
+                <p className="text-xs text-center text-[#1A1A1A] font-medium mt-2 leading-tight">Experienced<br/>Veterinary Team</p>
               </div>
 
-              {/* Orbit Item - Right (3 o'clock) */}
-              <div className="absolute top-1/2 right-0 transform -translate-y-1/2 translate-x-2 flex flex-col items-center">
-                <div className="w-14 h-14 md:w-16 md:h-16 bg-[#FFFBEB] border-2 border-[#FDE68A] rounded-xl flex items-center justify-center shadow-sm">
-                  <Award className="w-6 h-6 md:w-7 md:h-7 text-[#D97706]" />
+              {/* Orbit Item - Right (3 o'clock) - Exactly centered vertically */}
+              <div 
+                className="absolute flex flex-col items-center"
+                style={{
+                  right: '0',
+                  top: '50%',
+                  transform: 'translateY(-50%)'
+                }}
+              >
+                <div className="w-14 h-14 bg-[#FFFBEB] border-2 border-[#FDE68A] rounded-xl flex items-center justify-center shadow-sm">
+                  <Award className="w-6 h-6 text-[#D97706]" />
                 </div>
-                <p className="text-xs md:text-sm text-center text-[#1A1A1A] font-medium mt-2 leading-tight">Modern<br/>Equipment</p>
+                <p className="text-xs text-center text-[#1A1A1A] font-medium mt-2 leading-tight">Modern<br/>Equipment</p>
               </div>
 
-              {/* Orbit Item - Bottom (6 o'clock) */}
-              <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 flex flex-col items-center">
-                <div className="w-14 h-14 md:w-16 md:h-16 bg-[#FFFBEB] border-2 border-[#FDE68A] rounded-xl flex items-center justify-center shadow-sm">
-                  <Heart className="w-6 h-6 md:w-7 md:h-7 text-[#D97706]" />
+              {/* Orbit Item - Bottom (6 o'clock) - Exactly centered horizontally */}
+              <div 
+                className="absolute flex flex-col items-center"
+                style={{
+                  left: '50%',
+                  bottom: '0',
+                  transform: 'translateX(-50%)'
+                }}
+              >
+                <div className="w-14 h-14 bg-[#FFFBEB] border-2 border-[#FDE68A] rounded-xl flex items-center justify-center shadow-sm">
+                  <Heart className="w-6 h-6 text-[#D97706]" />
                 </div>
-                <p className="text-xs md:text-sm text-center text-[#1A1A1A] font-medium mt-2 leading-tight">Compassionate<br/>Care</p>
+                <p className="text-xs text-center text-[#1A1A1A] font-medium mt-2 leading-tight">Compassionate<br/>Care</p>
               </div>
 
-              {/* Orbit Item - Left (9 o'clock) */}
-              <div className="absolute top-1/2 left-0 transform -translate-y-1/2 -translate-x-2 flex flex-col items-center">
-                <div className="w-14 h-14 md:w-16 md:h-16 bg-[#FFFBEB] border-2 border-[#FDE68A] rounded-xl flex items-center justify-center shadow-sm">
-                  <DollarSign className="w-6 h-6 md:w-7 md:h-7 text-[#D97706]" />
+              {/* Orbit Item - Left (9 o'clock) - Exactly centered vertically */}
+              <div 
+                className="absolute flex flex-col items-center"
+                style={{
+                  left: '0',
+                  top: '50%',
+                  transform: 'translateY(-50%)'
+                }}
+              >
+                <div className="w-14 h-14 bg-[#FFFBEB] border-2 border-[#FDE68A] rounded-xl flex items-center justify-center shadow-sm">
+                  <DollarSign className="w-6 h-6 text-[#D97706]" />
                 </div>
-                <p className="text-xs md:text-sm text-center text-[#1A1A1A] font-medium mt-2 leading-tight">Transparent<br/>Pricing</p>
+                <p className="text-xs text-center text-[#1A1A1A] font-medium mt-2 leading-tight">Transparent<br/>Pricing</p>
               </div>
             </div>
           </motion.div>
@@ -831,51 +892,48 @@ const WhyChooseUsSection = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="relative flex justify-center lg:justify-start"
           >
-            {/* Decorative paw prints */}
-            <div className="absolute top-0 right-8 opacity-15 hidden lg:block">
-              <PawPrint className="w-16 h-16" style={{ fill: '#4F86F7' }} />
-            </div>
-            <div className="absolute bottom-20 right-0 opacity-10 hidden lg:block">
-              <PawPrint className="w-12 h-12" style={{ fill: '#4F86F7', transform: 'rotate(25deg)' }} />
+            {/* Decorative paw print - behind cards */}
+            <div className="absolute top-4 right-12 opacity-10 hidden lg:block z-0">
+              <PawPrint className="w-20 h-20" style={{ fill: '#4F86F7' }} />
             </div>
 
-            <div className="relative w-[300px] md:w-[340px] h-[380px] md:h-[420px]">
-              {/* Vertical connecting line */}
-              <div className="absolute left-4 top-[60px] bottom-[60px] w-px bg-gradient-to-b from-transparent via-[#1E5BBF]/20 to-transparent hidden md:block" />
-
-              {/* Card 1 - Yellow, tilted clockwise */}
-              <div className="absolute top-0 left-0 right-0">
-                <div className="flex items-start gap-3">
-                  <div className="w-3 h-3 rounded-full border-2 border-[#1E5BBF] bg-white mt-4 flex-shrink-0 hidden md:block" />
-                  <div className="bg-[#FFFBEB] border border-[#FDE68A] rounded-2xl px-5 py-4 shadow-[0_8px_24px_rgba(0,0,0,0.06)] transform rotate-[-4deg] hover:rotate-0 transition-transform duration-300 flex-1">
-                    <p className="text-[#1A1A1A] text-sm md:text-[15px] leading-relaxed">
-                      We provide <span className="font-bold">advanced medical treatment 24/7</span>
-                    </p>
-                  </div>
+            <div className="flex flex-col gap-6 relative z-10" style={{ width: '320px' }}>
+              {/* Card 1 - Yellow, slight tilt */}
+              <div className="relative flex items-center gap-4">
+                <div className="w-3 h-3 rounded-full border-2 border-[#1E5BBF] bg-white flex-shrink-0" />
+                <div 
+                  className="bg-[#FFFBEB] border border-[#FDE68A] rounded-2xl px-5 py-4 shadow-[0_6px_20px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_28px_rgba(0,0,0,0.08)] transition-all duration-300 flex-1"
+                  style={{ transform: 'rotate(-2deg)' }}
+                >
+                  <p className="text-[#1A1A1A] text-sm leading-relaxed">
+                    We provide <span className="font-bold">advanced medical treatment 24/7</span>
+                  </p>
                 </div>
               </div>
 
-              {/* Card 2 - Blue, slight opposite tilt */}
-              <div className="absolute top-[140px] md:top-[150px] left-0 right-0">
-                <div className="flex items-start gap-3">
-                  <div className="w-3 h-3 rounded-full border-2 border-[#1E5BBF] bg-white mt-4 flex-shrink-0 hidden md:block" />
-                  <div className="bg-[#EFF6FF] border border-[#BFDBFE] rounded-2xl px-5 py-4 shadow-[0_8px_24px_rgba(0,0,0,0.06)] transform rotate-[3deg] hover:rotate-0 transition-transform duration-300 flex-1 ml-4">
-                    <p className="text-[#1A1A1A] text-sm md:text-[15px] leading-relaxed">
-                      We are equipped with the <span className="font-bold">Best State-of-the-art facilities</span>
-                    </p>
-                  </div>
+              {/* Card 2 - Blue, opposite tilt */}
+              <div className="relative flex items-center gap-4">
+                <div className="w-3 h-3 rounded-full border-2 border-[#1E5BBF] bg-white flex-shrink-0" />
+                <div 
+                  className="bg-[#EFF6FF] border border-[#BFDBFE] rounded-2xl px-5 py-4 shadow-[0_6px_20px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_28px_rgba(0,0,0,0.08)] transition-all duration-300 flex-1"
+                  style={{ transform: 'rotate(2deg)' }}
+                >
+                  <p className="text-[#1A1A1A] text-sm leading-relaxed">
+                    We are equipped with the <span className="font-bold">Best State-of-the-art facilities</span>
+                  </p>
                 </div>
               </div>
 
-              {/* Card 3 - Yellow, tilted counter-clockwise */}
-              <div className="absolute top-[280px] md:top-[300px] left-0 right-0">
-                <div className="flex items-start gap-3">
-                  <div className="w-3 h-3 rounded-full border-2 border-[#1E5BBF] bg-white mt-4 flex-shrink-0 hidden md:block" />
-                  <div className="bg-[#FFFBEB] border border-[#FDE68A] rounded-2xl px-5 py-4 shadow-[0_8px_24px_rgba(0,0,0,0.06)] transform rotate-[-3deg] hover:rotate-0 transition-transform duration-300 flex-1 ml-2">
-                    <p className="text-[#1A1A1A] text-sm md:text-[15px] leading-relaxed">
-                      Diagnose and treat a <span className="font-bold">wide range of health conditions</span>
-                    </p>
-                  </div>
+              {/* Card 3 - Yellow, slight tilt */}
+              <div className="relative flex items-center gap-4">
+                <div className="w-3 h-3 rounded-full border-2 border-[#1E5BBF] bg-white flex-shrink-0" />
+                <div 
+                  className="bg-[#FFFBEB] border border-[#FDE68A] rounded-2xl px-5 py-4 shadow-[0_6px_20px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_28px_rgba(0,0,0,0.08)] transition-all duration-300 flex-1"
+                  style={{ transform: 'rotate(-1deg)' }}
+                >
+                  <p className="text-[#1A1A1A] text-sm leading-relaxed">
+                    Diagnose and treat a <span className="font-bold">wide range of health conditions</span>
+                  </p>
                 </div>
               </div>
             </div>
