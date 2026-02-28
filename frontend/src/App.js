@@ -794,34 +794,101 @@ const AppointmentSection = () => {
     }
   };
 
+  const featureBadges = [
+    "Experienced Doctors",
+    "Spacious & Hygienic",
+    "Emergency Care",
+    "Affordable Pricing"
+  ];
+
   return (
-    <section id="appointment" className="py-20 md:py-32 bg-white" data-testid="appointment-section">
-      <div className="container-custom">
-        <div className="max-w-3xl mx-auto">
+    <section id="appointment" className="py-0 bg-white overflow-hidden" data-testid="appointment-section">
+      <div className="grid lg:grid-cols-2">
+        {/* Left Side - Dog Promotion Section */}
+        <motion.div
+          initial={{ opacity: 0, x: -30 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="relative bg-gradient-to-br from-[#FFC107] to-[#FFB300] min-h-[600px] lg:min-h-[750px] flex items-center justify-center p-8 lg:p-12"
+        >
+          {/* Paw pattern overlay */}
+          <div className="absolute inset-0 opacity-[0.08]" style={{
+            backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cellipse cx='50' cy='65' rx='22' ry='18' fill='%23000'/%3E%3Cellipse cx='30' cy='35' rx='10' ry='12' fill='%23000'/%3E%3Cellipse cx='50' cy='25' rx='10' ry='12' fill='%23000'/%3E%3Cellipse cx='70' cy='35' rx='10' ry='12' fill='%23000'/%3E%3Cellipse cx='50' cy='48' rx='8' ry='10' fill='%23000'/%3E%3C/svg%3E")`,
+            backgroundSize: '80px 80px',
+          }} />
+
+          <div className="relative z-10 flex flex-col lg:flex-row items-center gap-8">
+            {/* Dog Image */}
+            <div className="relative">
+              <img
+                src="https://images.unsplash.com/photo-1570310944674-0a4f0950722e?w=400&h=500&fit=crop"
+                alt="Happy excited dog"
+                className="w-[280px] h-[350px] md:w-[320px] md:h-[400px] object-cover rounded-3xl"
+                style={{ filter: 'drop-shadow(0 20px 40px rgba(0,0,0,0.15))' }}
+              />
+            </div>
+
+            {/* Text Content */}
+            <div className="text-center lg:text-left">
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-2 leading-tight" style={{ fontFamily: 'Poppins, sans-serif', textShadow: '2px 2px 4px rgba(0,0,0,0.1)' }}>
+                Hurry Up<br />Hooman!!!!
+              </h2>
+              <p className="text-[#1A1A1A] text-lg font-medium mb-6 opacity-80">
+                Booking Fast
+              </p>
+
+              {/* Feature Badges */}
+              <div className="grid grid-cols-2 gap-3 mb-8">
+                {featureBadges.map((badge, index) => (
+                  <div
+                    key={index}
+                    className="px-4 py-2.5 bg-[#FFD54F] border border-[#1A1A1A]/20 rounded-full text-sm font-medium text-[#1A1A1A] text-center hover:scale-105 transition-transform cursor-default"
+                  >
+                    {badge}
+                  </div>
+                ))}
+              </div>
+
+              {/* CTA Button */}
+              <a href="#appointment-form">
+                <button className="px-8 py-4 bg-white text-[#1A1A1A] font-semibold rounded-full shadow-lg hover:bg-gray-100 transition-colors text-lg">
+                  Book a Visit
+                </button>
+              </a>
+            </div>
+          </div>
+        </motion.div>
+
+        {/* Right Side - Appointment Form */}
+        <motion.div
+          initial={{ opacity: 0, x: 30 }}
+          whileInView={{ opacity: 1, x: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="bg-white p-8 lg:p-12 flex flex-col justify-center"
+          id="appointment-form"
+        >
           {/* Header */}
-          <motion.div {...fadeInUp} className="text-center mb-12">
-            <span className="inline-block px-4 py-2 bg-[#EAF2FF] text-[#1E5BBF] rounded-full text-sm font-medium mb-6">
+          <div className="mb-8">
+            <span className="inline-block px-4 py-2 bg-[#EAF2FF] text-[#1E5BBF] rounded-full text-sm font-medium mb-4">
               Get Started
             </span>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1A1A1A] mb-4" style={{ fontFamily: 'Poppins, sans-serif' }}>
+            <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A1A] mb-3" style={{ fontFamily: 'Poppins, sans-serif' }}>
               Book an Appointment Today
             </h2>
-            <p className="text-[#64748B] text-lg">
+            <p className="text-[#64748B]">
               Fill out the form below and we'll get back to you shortly.
             </p>
-          </motion.div>
+          </div>
 
           {/* Form */}
-          <motion.form
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: 0.1 }}
+          <form
             onSubmit={handleSubmit(onSubmit)}
-            className="bg-[#F8FAFC] rounded-3xl p-8 md:p-12"
+            className="bg-[#F8FAFC] rounded-[20px] p-6 md:p-8 shadow-[0_20px_40px_rgba(0,0,0,0.05)]"
             data-testid="appointment-form"
           >
-            <div className="grid md:grid-cols-2 gap-6">
+            <div className="grid md:grid-cols-2 gap-5">
               {/* Full Name */}
               <div>
                 <label className="block text-sm font-medium text-[#1A1A1A] mb-2">
@@ -845,7 +912,7 @@ const AppointmentSection = () => {
                 </label>
                 <Input
                   {...register("phone")}
-                  placeholder="+1 (555) 123-4567"
+                  placeholder="+91 99720 36524"
                   className="form-input"
                   data-testid="input-phone"
                 />
@@ -950,7 +1017,7 @@ const AppointmentSection = () => {
                 <Textarea
                   {...register("message")}
                   placeholder="Tell us about your pet or any specific concerns..."
-                  className="form-input min-h-[120px]"
+                  className="form-input min-h-[100px]"
                   data-testid="input-message"
                 />
               </div>
@@ -958,14 +1025,14 @@ const AppointmentSection = () => {
 
             <Button
               type="submit"
-              className="btn-primary w-full mt-8"
+              className="w-full mt-6 bg-[#1E5BBF] hover:bg-[#164A99] text-white py-3 rounded-full font-medium transition-colors"
               disabled={isSubmitting}
               data-testid="submit-appointment"
             >
-              {isSubmitting ? "Booking..." : "Book Appointment"}
+              {isSubmitting ? "Submitting..." : "Submit Appointment"}
             </Button>
-          </motion.form>
-        </div>
+          </form>
+        </motion.div>
       </div>
     </section>
   );
