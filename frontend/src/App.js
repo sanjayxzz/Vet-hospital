@@ -473,7 +473,7 @@ const GoogleReviewsSection = () => {
       name: "Devika N",
       rating: 5,
       text: "Clean facility, knowledgeable staff, and quick response during emergencies. Highly recommended for pet parents in Bangalore.",
-      avatar: "https://images.unsplash.com/photo-1537357919332-6ae888268cfa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwyfHx3aGl0ZSUyMHBvbWVyYW5pYW4lMjBkb2clMjBmYWNlfGVufDB8fHx8MTc3MjI3NzQwMnww&ixlib=rb-4.1.0&q=85"
+      avatar: "https://images.unsplash.com/photo-1643435690300-a7af818ea471?w=200&h=200&fit=crop&crop=face"
     }
   ];
 
