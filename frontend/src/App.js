@@ -794,245 +794,224 @@ const AppointmentSection = () => {
     }
   };
 
-  const featureBadges = [
-    "Experienced Doctors",
-    "Spacious & Hygienic",
-    "Emergency Care",
-    "Affordable Pricing"
-  ];
-
   return (
-    <section id="appointment" className="py-0 bg-white overflow-hidden" data-testid="appointment-section">
-      <div className="grid lg:grid-cols-2">
-        {/* Left Side - Dog Promotion Section */}
-        <motion.div
-          initial={{ opacity: 0, x: -30 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="relative bg-gradient-to-br from-[#FFC107] to-[#FFB300] min-h-[600px] lg:min-h-[750px] flex items-center justify-center p-8 lg:p-12"
-        >
-          {/* Paw pattern overlay */}
-          <div className="absolute inset-0 opacity-[0.08]" style={{
-            backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cellipse cx='50' cy='65' rx='22' ry='18' fill='%23000'/%3E%3Cellipse cx='30' cy='35' rx='10' ry='12' fill='%23000'/%3E%3Cellipse cx='50' cy='25' rx='10' ry='12' fill='%23000'/%3E%3Cellipse cx='70' cy='35' rx='10' ry='12' fill='%23000'/%3E%3Cellipse cx='50' cy='48' rx='8' ry='10' fill='%23000'/%3E%3C/svg%3E")`,
-            backgroundSize: '80px 80px',
-          }} />
-
-          <div className="relative z-10 flex flex-col lg:flex-row items-center gap-8">
-            {/* Dog Image */}
+    <section id="appointment" className="py-20 md:py-32 bg-white relative overflow-hidden" data-testid="appointment-section">
+      <div className="container-custom">
+        <div className="relative">
+          {/* Decorative Dog Accent - Left Side (Desktop) */}
+          <div className="hidden lg:block absolute left-0 top-1/2 -translate-y-1/2 -translate-x-8 z-10">
             <div className="relative">
+              {/* Light blue circular background */}
+              <div className="absolute inset-0 w-[220px] h-[280px] bg-[#EAF2FF] rounded-[40px] -z-10 transform -rotate-6" />
+              
+              {/* Dog image */}
               <img
-                src="https://images.unsplash.com/photo-1570310944674-0a4f0950722e?w=400&h=500&fit=crop"
-                alt="Happy excited dog"
-                className="w-[280px] h-[350px] md:w-[320px] md:h-[400px] object-cover rounded-3xl"
-                style={{ filter: 'drop-shadow(0 20px 40px rgba(0,0,0,0.15))' }}
+                src="https://images.unsplash.com/photo-1696341973404-1c4745b1248c?w=300&h=380&fit=crop&crop=center"
+                alt="Friendly white dog"
+                className="w-[200px] h-[260px] object-cover rounded-[20px] shadow-[0_25px_50px_rgba(0,0,0,0.08)]"
+              />
+              
+              {/* Speech Bubble */}
+              <div className="absolute -top-2 -right-16 bg-white px-4 py-2.5 rounded-[18px] shadow-[0_8px_24px_rgba(0,0,0,0.08)]">
+                <p className="text-[#1E5BBF] font-medium text-sm whitespace-nowrap">Hurry up, human.</p>
+                {/* Bubble tail */}
+                <div className="absolute bottom-0 left-4 transform translate-y-2">
+                  <div className="w-0 h-0 border-l-[8px] border-l-transparent border-r-[8px] border-r-transparent border-t-[10px] border-t-white" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Mobile Dog Accent */}
+          <div className="lg:hidden flex flex-col items-center mb-8">
+            <div className="relative">
+              {/* Light blue background */}
+              <div className="absolute inset-0 w-[160px] h-[200px] bg-[#EAF2FF] rounded-[30px] -z-10 transform -rotate-3 left-1/2 -translate-x-1/2" />
+              
+              {/* Dog image */}
+              <img
+                src="https://images.unsplash.com/photo-1696341973404-1c4745b1248c?w=200&h=250&fit=crop&crop=center"
+                alt="Friendly white dog"
+                className="w-[140px] h-[180px] object-cover rounded-[16px] shadow-[0_20px_40px_rgba(0,0,0,0.08)] mx-auto"
               />
             </div>
+            
+            {/* Speech Bubble - Mobile */}
+            <div className="bg-white px-4 py-2 rounded-[16px] shadow-[0_6px_20px_rgba(0,0,0,0.06)] mt-3">
+              <p className="text-[#1E5BBF] font-medium text-sm">Hurry up, human.</p>
+            </div>
+          </div>
 
-            {/* Text Content */}
-            <div className="text-center lg:text-left">
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-2 leading-tight" style={{ fontFamily: 'Poppins, sans-serif', textShadow: '2px 2px 4px rgba(0,0,0,0.1)' }}>
-                Hurry Up<br />Hooman!!!!
+          <div className="max-w-3xl mx-auto lg:ml-auto lg:mr-0 lg:max-w-2xl">
+            {/* Header */}
+            <motion.div {...fadeInUp} className="text-center mb-12">
+              <span className="inline-block px-4 py-2 bg-[#EAF2FF] text-[#1E5BBF] rounded-full text-sm font-medium mb-6">
+                Get Started
+              </span>
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1A1A1A] mb-4" style={{ fontFamily: 'Poppins, sans-serif' }}>
+                Book an Appointment Today
               </h2>
-              <p className="text-[#1A1A1A] text-lg font-medium mb-6 opacity-80">
-                Booking Fast
+              <p className="text-[#64748B] text-lg">
+                Fill out the form below and we'll get back to you shortly.
               </p>
+            </motion.div>
 
-              {/* Feature Badges */}
-              <div className="grid grid-cols-2 gap-3 mb-8">
-                {featureBadges.map((badge, index) => (
-                  <div
-                    key={index}
-                    className="px-4 py-2.5 bg-[#FFD54F] border border-[#1A1A1A]/20 rounded-full text-sm font-medium text-[#1A1A1A] text-center hover:scale-105 transition-transform cursor-default"
-                  >
-                    {badge}
-                  </div>
-                ))}
-              </div>
-
-              {/* CTA Button */}
-              <a href="#appointment-form">
-                <button className="px-8 py-4 bg-white text-[#1A1A1A] font-semibold rounded-full shadow-lg hover:bg-gray-100 transition-colors text-lg">
-                  Book a Visit
-                </button>
-              </a>
-            </div>
-          </div>
-        </motion.div>
-
-        {/* Right Side - Appointment Form */}
-        <motion.div
-          initial={{ opacity: 0, x: 30 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="bg-white p-8 lg:p-12 flex flex-col justify-center"
-          id="appointment-form"
-        >
-          {/* Header */}
-          <div className="mb-8">
-            <span className="inline-block px-4 py-2 bg-[#EAF2FF] text-[#1E5BBF] rounded-full text-sm font-medium mb-4">
-              Get Started
-            </span>
-            <h2 className="text-3xl md:text-4xl font-bold text-[#1A1A1A] mb-3" style={{ fontFamily: 'Poppins, sans-serif' }}>
-              Book an Appointment Today
-            </h2>
-            <p className="text-[#64748B]">
-              Fill out the form below and we'll get back to you shortly.
-            </p>
-          </div>
-
-          {/* Form */}
-          <form
-            onSubmit={handleSubmit(onSubmit)}
-            className="bg-[#F8FAFC] rounded-[20px] p-6 md:p-8 shadow-[0_20px_40px_rgba(0,0,0,0.05)]"
-            data-testid="appointment-form"
-          >
-            <div className="grid md:grid-cols-2 gap-5">
-              {/* Full Name */}
-              <div>
-                <label className="block text-sm font-medium text-[#1A1A1A] mb-2">
-                  Full Name *
-                </label>
-                <Input
-                  {...register("full_name")}
-                  placeholder="John Doe"
-                  className="form-input"
-                  data-testid="input-full-name"
-                />
-                {errors.full_name && (
-                  <p className="text-red-500 text-sm mt-1">{errors.full_name.message}</p>
-                )}
-              </div>
-
-              {/* Phone */}
-              <div>
-                <label className="block text-sm font-medium text-[#1A1A1A] mb-2">
-                  Phone Number *
-                </label>
-                <Input
-                  {...register("phone")}
-                  placeholder="+91 99720 36524"
-                  className="form-input"
-                  data-testid="input-phone"
-                />
-                {errors.phone && (
-                  <p className="text-red-500 text-sm mt-1">{errors.phone.message}</p>
-                )}
-              </div>
-
-              {/* Pet Type */}
-              <div>
-                <label className="block text-sm font-medium text-[#1A1A1A] mb-2">
-                  Pet Type *
-                </label>
-                <Select onValueChange={(value) => setValue("pet_type", value)}>
-                  <SelectTrigger className="form-input" data-testid="select-pet-type">
-                    <SelectValue placeholder="Select pet type" />
-                  </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="dog">Dog</SelectItem>
-                    <SelectItem value="cat">Cat</SelectItem>
-                    <SelectItem value="bird">Bird</SelectItem>
-                    <SelectItem value="rabbit">Rabbit</SelectItem>
-                    <SelectItem value="other">Other</SelectItem>
-                  </SelectContent>
-                </Select>
-                {errors.pet_type && (
-                  <p className="text-red-500 text-sm mt-1">{errors.pet_type.message}</p>
-                )}
-              </div>
-
-              {/* Service */}
-              <div>
-                <label className="block text-sm font-medium text-[#1A1A1A] mb-2">
-                  Service Required *
-                </label>
-                <Select onValueChange={(value) => setValue("service", value)}>
-                  <SelectTrigger className="form-input" data-testid="select-service">
-                    <SelectValue placeholder="Select service" />
-                  </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="checkup">General Health Checkup</SelectItem>
-                    <SelectItem value="vaccination">Vaccination</SelectItem>
-                    <SelectItem value="surgery">Surgery</SelectItem>
-                    <SelectItem value="dental">Dental Care</SelectItem>
-                    <SelectItem value="diagnostics">Diagnostics</SelectItem>
-                    <SelectItem value="emergency">Emergency Care</SelectItem>
-                    <SelectItem value="grooming">Grooming</SelectItem>
-                    <SelectItem value="homevisit">Home Visit</SelectItem>
-                  </SelectContent>
-                </Select>
-                {errors.service && (
-                  <p className="text-red-500 text-sm mt-1">{errors.service.message}</p>
-                )}
-              </div>
-
-              {/* Date */}
-              <div className="md:col-span-2">
-                <label className="block text-sm font-medium text-[#1A1A1A] mb-2">
-                  Preferred Date *
-                </label>
-                <Popover>
-                  <PopoverTrigger asChild>
-                    <Button
-                      type="button"
-                      variant="outline"
-                      className="w-full form-input justify-start text-left font-normal"
-                      data-testid="select-date"
-                    >
-                      <Clock className="mr-2 h-4 w-4" />
-                      {date ? format(date, "PPP") : "Pick a date"}
-                    </Button>
-                  </PopoverTrigger>
-                  <PopoverContent className="w-auto p-0" align="start">
-                    <Calendar
-                      mode="single"
-                      selected={date}
-                      onSelect={(selectedDate) => {
-                        if (selectedDate) {
-                          setDate(selectedDate);
-                          setValue("preferred_date", format(selectedDate, "yyyy-MM-dd"), { shouldValidate: true });
-                        }
-                      }}
-                      disabled={(d) => {
-                        const today = new Date();
-                        today.setHours(0, 0, 0, 0);
-                        return d < today;
-                      }}
-                      initialFocus
-                    />
-                  </PopoverContent>
-                </Popover>
-                {errors.preferred_date && (
-                  <p className="text-red-500 text-sm mt-1">{errors.preferred_date.message}</p>
-                )}
-              </div>
-
-              {/* Message */}
-              <div className="md:col-span-2">
-                <label className="block text-sm font-medium text-[#1A1A1A] mb-2">
-                  Additional Message
-                </label>
-                <Textarea
-                  {...register("message")}
-                  placeholder="Tell us about your pet or any specific concerns..."
-                  className="form-input min-h-[100px]"
-                  data-testid="input-message"
-                />
-              </div>
-            </div>
-
-            <Button
-              type="submit"
-              className="w-full mt-6 bg-[#1E5BBF] hover:bg-[#164A99] text-white py-3 rounded-full font-medium transition-colors"
-              disabled={isSubmitting}
-              data-testid="submit-appointment"
+            {/* Form */}
+            <motion.form
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+              onSubmit={handleSubmit(onSubmit)}
+              className="bg-[#F8FAFC] rounded-3xl p-8 md:p-12"
+              data-testid="appointment-form"
             >
-              {isSubmitting ? "Submitting..." : "Submit Appointment"}
-            </Button>
-          </form>
-        </motion.div>
+              <div className="grid md:grid-cols-2 gap-6">
+                {/* Full Name */}
+                <div>
+                  <label className="block text-sm font-medium text-[#1A1A1A] mb-2">
+                    Full Name *
+                  </label>
+                  <Input
+                    {...register("full_name")}
+                    placeholder="John Doe"
+                    className="form-input"
+                    data-testid="input-full-name"
+                  />
+                  {errors.full_name && (
+                    <p className="text-red-500 text-sm mt-1">{errors.full_name.message}</p>
+                  )}
+                </div>
+
+                {/* Phone */}
+                <div>
+                  <label className="block text-sm font-medium text-[#1A1A1A] mb-2">
+                    Phone Number *
+                  </label>
+                  <Input
+                    {...register("phone")}
+                    placeholder="+91 99720 36524"
+                    className="form-input"
+                    data-testid="input-phone"
+                  />
+                  {errors.phone && (
+                    <p className="text-red-500 text-sm mt-1">{errors.phone.message}</p>
+                  )}
+                </div>
+
+                {/* Pet Type */}
+                <div>
+                  <label className="block text-sm font-medium text-[#1A1A1A] mb-2">
+                    Pet Type *
+                  </label>
+                  <Select onValueChange={(value) => setValue("pet_type", value)}>
+                    <SelectTrigger className="form-input" data-testid="select-pet-type">
+                      <SelectValue placeholder="Select pet type" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="dog">Dog</SelectItem>
+                      <SelectItem value="cat">Cat</SelectItem>
+                      <SelectItem value="bird">Bird</SelectItem>
+                      <SelectItem value="rabbit">Rabbit</SelectItem>
+                      <SelectItem value="other">Other</SelectItem>
+                    </SelectContent>
+                  </Select>
+                  {errors.pet_type && (
+                    <p className="text-red-500 text-sm mt-1">{errors.pet_type.message}</p>
+                  )}
+                </div>
+
+                {/* Service */}
+                <div>
+                  <label className="block text-sm font-medium text-[#1A1A1A] mb-2">
+                    Service Required *
+                  </label>
+                  <Select onValueChange={(value) => setValue("service", value)}>
+                    <SelectTrigger className="form-input" data-testid="select-service">
+                      <SelectValue placeholder="Select service" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="checkup">General Health Checkup</SelectItem>
+                      <SelectItem value="vaccination">Vaccination</SelectItem>
+                      <SelectItem value="surgery">Surgery</SelectItem>
+                      <SelectItem value="dental">Dental Care</SelectItem>
+                      <SelectItem value="diagnostics">Diagnostics</SelectItem>
+                      <SelectItem value="emergency">Emergency Care</SelectItem>
+                      <SelectItem value="grooming">Grooming</SelectItem>
+                      <SelectItem value="homevisit">Home Visit</SelectItem>
+                    </SelectContent>
+                  </Select>
+                  {errors.service && (
+                    <p className="text-red-500 text-sm mt-1">{errors.service.message}</p>
+                  )}
+                </div>
+
+                {/* Date */}
+                <div className="md:col-span-2">
+                  <label className="block text-sm font-medium text-[#1A1A1A] mb-2">
+                    Preferred Date *
+                  </label>
+                  <Popover>
+                    <PopoverTrigger asChild>
+                      <Button
+                        type="button"
+                        variant="outline"
+                        className="w-full form-input justify-start text-left font-normal"
+                        data-testid="select-date"
+                      >
+                        <Clock className="mr-2 h-4 w-4" />
+                        {date ? format(date, "PPP") : "Pick a date"}
+                      </Button>
+                    </PopoverTrigger>
+                    <PopoverContent className="w-auto p-0" align="start">
+                      <Calendar
+                        mode="single"
+                        selected={date}
+                        onSelect={(selectedDate) => {
+                          if (selectedDate) {
+                            setDate(selectedDate);
+                            setValue("preferred_date", format(selectedDate, "yyyy-MM-dd"), { shouldValidate: true });
+                          }
+                        }}
+                        disabled={(d) => {
+                          const today = new Date();
+                          today.setHours(0, 0, 0, 0);
+                          return d < today;
+                        }}
+                        initialFocus
+                      />
+                    </PopoverContent>
+                  </Popover>
+                  {errors.preferred_date && (
+                    <p className="text-red-500 text-sm mt-1">{errors.preferred_date.message}</p>
+                  )}
+                </div>
+
+                {/* Message */}
+                <div className="md:col-span-2">
+                  <label className="block text-sm font-medium text-[#1A1A1A] mb-2">
+                    Additional Message
+                  </label>
+                  <Textarea
+                    {...register("message")}
+                    placeholder="Tell us about your pet or any specific concerns..."
+                    className="form-input min-h-[120px]"
+                    data-testid="input-message"
+                  />
+                </div>
+              </div>
+
+              <Button
+                type="submit"
+                className="btn-primary w-full mt-8"
+                disabled={isSubmitting}
+                data-testid="submit-appointment"
+              >
+                {isSubmitting ? "Booking..." : "Book Appointment"}
+              </Button>
+            </motion.form>
+          </div>
+        </div>
       </div>
     </section>
   );
