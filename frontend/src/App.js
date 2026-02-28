@@ -412,19 +412,19 @@ const GoogleReviewsSection = () => {
       name: "Sapna B",
       rating: 5,
       text: "Dr. Varun and the team provide exceptional care. The 24/7 availability gives complete peace of mind. My pet always receives compassionate and professional treatment.",
-      avatar: "S"
+      avatar: "https://images.unsplash.com/photo-1519619213474-27d00cb019cb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwxfHxnb2xkZW4lMjByZXRyaWV2ZXIlMjBwdXBweSUyMGZhY2UlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzIyNzc0MDB8MA&ixlib=rb-4.1.0&q=85"
     },
     {
       name: "Thanga D",
       rating: 5,
       text: "Outstanding service and genuine love for animals. The doctors explain everything clearly and handle pets with extreme patience and care.",
-      avatar: "T"
+      avatar: "https://images.unsplash.com/photo-1549308423-a9b1b61cd4b1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwyfHxiZWFnbGUlMjBkb2clMjBmYWNlJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzcyMjc3NDAxfDA&ixlib=rb-4.1.0&q=85"
     },
     {
       name: "Devika N",
       rating: 5,
       text: "Clean facility, knowledgeable staff, and quick response during emergencies. Highly recommended for pet parents in Bangalore.",
-      avatar: "D"
+      avatar: "https://images.unsplash.com/photo-1537357919332-6ae888268cfa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwyfHx3aGl0ZSUyMHBvbWVyYW5pYW4lMjBkb2clMjBmYWNlfGVufDB8fHx8MTc3MjI3NzQwMnww&ixlib=rb-4.1.0&q=85"
     }
   ];
 
