@@ -1166,6 +1166,7 @@ function App() {
       <Navbar />
       <main>
         <HeroSection />
+        <GoogleReviewsSection />
         <AboutSection />
         <ServicesSection />
         <WhyChooseUsSection />
