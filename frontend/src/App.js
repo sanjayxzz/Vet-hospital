@@ -795,40 +795,51 @@ const AppointmentSection = () => {
   };
 
   return (
-    <section id="appointment" className="py-20 md:py-28 bg-gradient-to-b from-white to-[#F5F9FF] relative overflow-hidden" data-testid="appointment-section">
+    <section id="appointment" className="py-16 md:py-24 bg-gradient-to-b from-white to-[#F5F9FF] relative overflow-hidden" data-testid="appointment-section">
       <div className="container-custom">
-        {/* Header - Centered */}
-        <motion.div {...fadeInUp} className="text-center mb-14">
-          <span className="inline-block px-4 py-2 bg-[#EAF2FF] text-[#1E5BBF] rounded-full text-sm font-medium mb-6">
+        {/* Header - Left aligned on desktop */}
+        <motion.div {...fadeInUp} className="text-center lg:text-left mb-10 lg:ml-[35%]">
+          <span className="inline-block px-4 py-2 bg-[#EAF2FF] text-[#1E5BBF] rounded-full text-sm font-medium mb-5">
             Get Started
           </span>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1A1A1A] mb-4" style={{ fontFamily: 'Poppins, sans-serif' }}>
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1A1A1A] mb-3" style={{ fontFamily: 'Poppins, sans-serif' }}>
             Book an Appointment Today
           </h2>
-          <p className="text-[#64748B] text-lg">
+          <p className="text-[#64748B] text-base md:text-lg">
             Fill out the form below and we'll get back to you shortly.
           </p>
         </motion.div>
 
-        {/* Main Content - Clean Split Layout */}
-        <div className="flex flex-col lg:flex-row items-center justify-center gap-8 lg:gap-12">
+        {/* Main Content - Dog and Form side by side */}
+        <div className="flex flex-col lg:flex-row items-stretch">
           
-          {/* Left Side - Dog with Text (Clean) */}
+          {/* Left Side - Dog Section */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="relative flex flex-col items-center lg:items-end"
+            className="relative lg:w-[35%] flex flex-col items-center lg:items-start"
           >
-            {/* Soft blue circle background */}
-            <div className="absolute w-[280px] h-[320px] md:w-[320px] md:h-[380px] bg-[#EAF2FF] rounded-full -z-10 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 blur-[2px]" />
+            {/* Light blue blob background */}
+            <div className="absolute w-[300px] h-[400px] md:w-[350px] md:h-[480px] bg-[#E8F1FC] rounded-[50%_50%_50%_50%/40%_40%_60%_60%] -z-10 left-1/2 lg:left-0 transform -translate-x-1/2 lg:translate-x-0 lg:-left-8 top-0" />
             
-            {/* Dog Image with speech bubble included */}
+            {/* Speech bubble text */}
+            <div className="relative z-10 mb-2 ml-0 lg:ml-24">
+              <div className="bg-white/90 backdrop-blur-sm px-6 py-3 rounded-[24px] shadow-[0_4px_20px_rgba(0,0,0,0.06)] inline-block">
+                <p className="text-[#1E5BBF] font-medium text-lg">Hurry up, human.</p>
+              </div>
+              {/* Bubble tail */}
+              <div className="absolute -bottom-2 left-8">
+                <div className="w-0 h-0 border-l-[10px] border-l-transparent border-r-[10px] border-r-transparent border-t-[12px] border-t-white/90" />
+              </div>
+            </div>
+            
+            {/* Dog Image */}
             <img
-              src="https://customer-assets.emergentagent.com/job_paw-care-premium/artifacts/iji2itkk_ChatGPT%20Image%20Feb%2028%2C%202026%2C%2005_16_11%20PM.png"
-              alt="Happy singing dog saying Hurry up human"
-              className="w-[280px] h-[340px] md:w-[320px] md:h-[400px] object-contain"
+              src="https://customer-assets.emergentagent.com/job_paw-care-premium/artifacts/bktup9ur_ChatGPT%20Image%20Feb%2028%2C%202026%2C%2005_26_56%20PM.png"
+              alt="Happy singing dog with microphone"
+              className="w-[280px] h-[380px] md:w-[320px] md:h-[440px] lg:w-[360px] lg:h-[480px] object-contain relative z-10"
             />
           </motion.div>
 
@@ -838,11 +849,11 @@ const AppointmentSection = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="w-full max-w-xl"
+            className="lg:w-[65%] w-full mt-8 lg:mt-0 lg:pl-8"
           >
             <form
               onSubmit={handleSubmit(onSubmit)}
-              className="bg-white rounded-3xl p-6 md:p-10 shadow-[0_10px_40px_rgba(0,0,0,0.04)] border border-gray-50"
+              className="space-y-5"
               data-testid="appointment-form"
             >
               <div className="grid md:grid-cols-2 gap-5">
@@ -854,7 +865,7 @@ const AppointmentSection = () => {
                   <Input
                     {...register("full_name")}
                     placeholder="John Doe"
-                    className="form-input"
+                    className="w-full px-4 py-3 border border-gray-200 rounded-xl bg-white focus:border-[#1E5BBF] focus:ring-2 focus:ring-[#1E5BBF]/20 transition-all"
                     data-testid="input-full-name"
                   />
                   {errors.full_name && (
@@ -870,7 +881,7 @@ const AppointmentSection = () => {
                   <Input
                     {...register("phone")}
                     placeholder="+91 99720 36524"
-                    className="form-input"
+                    className="w-full px-4 py-3 border border-gray-200 rounded-xl bg-white focus:border-[#1E5BBF] focus:ring-2 focus:ring-[#1E5BBF]/20 transition-all"
                     data-testid="input-phone"
                   />
                   {errors.phone && (
@@ -884,7 +895,7 @@ const AppointmentSection = () => {
                     Pet Type *
                   </label>
                   <Select onValueChange={(value) => setValue("pet_type", value)}>
-                    <SelectTrigger className="form-input" data-testid="select-pet-type">
+                    <SelectTrigger className="w-full px-4 py-3 border border-gray-200 rounded-xl bg-white h-auto" data-testid="select-pet-type">
                       <SelectValue placeholder="Select pet type" />
                     </SelectTrigger>
                     <SelectContent>
@@ -906,7 +917,7 @@ const AppointmentSection = () => {
                     Service Required *
                   </label>
                   <Select onValueChange={(value) => setValue("service", value)}>
-                    <SelectTrigger className="form-input" data-testid="select-service">
+                    <SelectTrigger className="w-full px-4 py-3 border border-gray-200 rounded-xl bg-white h-auto" data-testid="select-service">
                       <SelectValue placeholder="Select service" />
                     </SelectTrigger>
                     <SelectContent>
@@ -935,11 +946,13 @@ const AppointmentSection = () => {
                       <Button
                         type="button"
                         variant="outline"
-                        className="w-full form-input justify-start text-left font-normal"
+                        className="w-full px-4 py-3 border border-gray-200 rounded-xl bg-white justify-start text-left font-normal h-auto hover:bg-gray-50"
                         data-testid="select-date"
                       >
-                        <Clock className="mr-2 h-4 w-4" />
-                        {date ? format(date, "PPP") : "Pick a date"}
+                        <Clock className="mr-2 h-4 w-4 text-gray-400" />
+                        <span className={date ? "text-[#1A1A1A]" : "text-gray-400"}>
+                          {date ? format(date, "PPP") : "Pick a date"}
+                        </span>
                       </Button>
                     </PopoverTrigger>
                     <PopoverContent className="w-auto p-0" align="start">
@@ -974,7 +987,7 @@ const AppointmentSection = () => {
                   <Textarea
                     {...register("message")}
                     placeholder="Tell us about your pet or any specific concerns..."
-                    className="form-input min-h-[100px]"
+                    className="w-full px-4 py-3 border border-gray-200 rounded-xl bg-white min-h-[100px] focus:border-[#1E5BBF] focus:ring-2 focus:ring-[#1E5BBF]/20 transition-all resize-none"
                     data-testid="input-message"
                   />
                 </div>
@@ -982,7 +995,7 @@ const AppointmentSection = () => {
 
               <Button
                 type="submit"
-                className="w-full md:w-auto md:px-12 mt-6 bg-[#1E5BBF] hover:bg-[#164A99] text-white py-3 rounded-full font-medium transition-colors"
+                className="w-full md:w-auto md:px-10 bg-[#1E5BBF] hover:bg-[#164A99] text-white py-3 rounded-full font-medium transition-colors text-base"
                 disabled={isSubmitting}
                 data-testid="submit-appointment"
               >
